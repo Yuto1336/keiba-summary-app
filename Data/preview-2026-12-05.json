@@ -417,133 +417,131 @@
    "courseTrait": "中山芝1200m（外回り）は直線約310mと短く、先行・好位で運べる馬が有利。スプリント戦でペースが速くなりやすく、好位の粘り込みがポイントになる。",
    "pace": "逃げ候補はブラックチャリスとヒシアイラで、メイショウヨゾラ、ロードトレイルら先行勢も揃う。16頭立てのスプリント戦でペースは平均〜やや速めになりそう。外回りの直線は短く、好位で運べる馬が有利。",
    "favored": "好位で運べるメイショウヨゾラとロードトレイル、ハナを切れれば粘るブラックチャリス、流れが速くなれば中団から差すカウスリップとロジケープ。",
-   "notes": [
-    "枠順・馬番は12月4日夜の確認時点で未発表。出馬表はnetkeiba掲載順。"
-   ],
+   "notes": [],
    "horses": [
     {
-     "number": null,
-     "bracket": null,
+     "number": 8,
+     "bracket": 4,
      "name": "イツモニコニコ",
      "jockey": "石橋脩",
      "style": "差し〜追い込み",
      "comment": "近走は4〜14番手の中団〜後方で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 15,
+     "bracket": 8,
      "name": "エコロレジーナ",
      "jockey": "菊沢一樹",
      "style": "先行〜差し",
      "comment": "近走は1〜12番手と幅がある。直線競馬の通過順は1点のみ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 7,
+     "bracket": 4,
      "name": "カウスリップ",
      "jockey": "津村明秀",
      "style": "先行〜差し",
      "comment": "近走は2〜7番手の好位〜中団で運ぶ。直線競馬の通過順は1点のみ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 2,
+     "bracket": 1,
      "name": "カンシン",
      "jockey": "菅原明良",
      "style": "差し",
      "comment": "近走は8〜10番手の中団で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 3,
+     "bracket": 2,
      "name": "サウザンサニー",
      "jockey": "大野拓弥",
      "style": "追い込み",
      "comment": "近走は12〜16番手の後方で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 16,
+     "bracket": 8,
      "name": "タマモイカロス",
      "jockey": "内田博幸",
      "style": "差し〜追い込み",
      "comment": "近走は8〜12番手の中団〜後方で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 5,
+     "bracket": 3,
      "name": "ヒシアイラ",
      "jockey": "A.プーシャン",
      "style": "先行〜差し",
      "comment": "近走は1〜9番手と幅があり、ハナを切ったこともある"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 9,
+     "bracket": 5,
      "name": "ブラックチャリス",
      "jockey": "横山武史",
      "style": "逃げ〜先行",
      "comment": "近走は1〜13番手と幅があり、ハナを切ったこともある"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 6,
+     "bracket": 3,
      "name": "マサノカナリア",
      "jockey": "佐々木大輔",
      "style": "差し",
      "comment": "近走は4〜15番手と幅がある"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 12,
+     "bracket": 6,
      "name": "メイショウヨゾラ",
      "jockey": "田辺裕信",
      "style": "先行",
      "comment": "近走は2〜3番手の好位で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 11,
+     "bracket": 6,
      "name": "レディントン",
      "jockey": "杉原誠人",
      "style": "先行〜差し",
      "comment": "近走は2〜15番手と幅がある"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 14,
+     "bracket": 7,
      "name": "レッドアヴァンティ",
      "jockey": "長浜鴻緒",
      "style": "差し〜追い込み",
      "comment": "近走は6〜13番手の中団〜後方で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 4,
+     "bracket": 2,
      "name": "レッドエヴァンス",
      "jockey": "R.ムーア",
      "style": "差し〜追い込み",
      "comment": "近走は4〜16番手の中団〜後方で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 13,
+     "bracket": 7,
      "name": "ロードトレイル",
      "jockey": "横山琉人",
      "style": "先行",
      "comment": "近走は2〜4番手の好位で運ぶ。直線競馬の通過順は1点のみ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 1,
+     "bracket": 1,
      "name": "ロードフォアエース",
      "jockey": "T.マーカンド",
      "style": "差し〜追い込み",
      "comment": "近走は3〜13番手と幅がある"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 10,
+     "bracket": 5,
      "name": "ロジケープ",
      "jockey": "丹内祐次",
      "style": "先行〜差し",
@@ -562,133 +560,131 @@
    "courseTrait": "阪神ダート1200mはワンターンで直線約352m。先行・好位で運べる馬が有利な傾向で、ペースが速くなれば中団の差し馬にも出番が回ってくる。",
    "pace": "逃げ・先行型が多く、グランフォーブル、ポールセン、マニバドラ、プレゼンティーア、ファムエレガンテ、メイショウホウレンらがハナを争う形になりそう。先行勢が揃ってペースは速くなりやすく、好位の粘り込みと中団からの差しがポイントになる。日曜の阪神は雨予報で、ダートは重〜不良の見方もあり、道悪巧者にも注意。",
    "favored": "ハナ争いが激しくなれば中団から差すショウナンアビアスとジョーメッドヴィン、好位で運べるエコロエイト、ハナを切れれば粘るポールセンとプレゼンティーア。",
-   "notes": [
-    "枠順・馬番は12月4日夜の確認時点で未発表。出馬表はnetkeiba掲載順。"
-   ],
+   "notes": [],
    "horses": [
     {
-     "number": null,
-     "bracket": null,
+     "number": 7,
+     "bracket": 4,
      "name": "エコロエイト",
      "jockey": "江田照男",
      "style": "先行",
      "comment": "近走は1〜9番手と幅があり、好位で運ぶことが多い"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 13,
+     "bracket": 7,
      "name": "エティエンヌ",
      "jockey": "吉田隼人",
      "style": "追い込み",
      "comment": "近走は10〜16番手の後方で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 8,
+     "bracket": 4,
      "name": "エンヤラヴフェイス",
      "jockey": "川須栄彦",
      "style": "追い込み",
      "comment": "近走は11〜16番手の後方で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 10,
+     "bracket": 5,
      "name": "カルプスペルシュ",
      "jockey": "富田暁",
      "style": "先行〜差し",
      "comment": "近走は2〜12番手と幅がある。芝戦3走あり"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 14,
+     "bracket": 7,
      "name": "グッジョブ",
      "jockey": "M.デムーロ",
      "style": "追い込み",
      "comment": "近走は9〜16番手の後方で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 15,
+     "bracket": 8,
      "name": "グランフォーブル",
      "jockey": "酒井学",
      "style": "逃げ〜先行",
      "comment": "近走は1〜2番手で運び、ハナを切ることが多い。2025年10月以来の休み明け"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 2,
+     "bracket": 1,
      "name": "ゲッティヴィラ",
      "jockey": "幸英明",
      "style": "差し",
      "comment": "近走は7〜12番手の中団〜後方で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 11,
+     "bracket": 6,
      "name": "ショウナンアビアス",
      "jockey": "北村友一",
      "style": "差し",
      "comment": "近走は5〜9番手の中団で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 9,
+     "bracket": 5,
      "name": "ジョーメッドヴィン",
      "jockey": "吉村誠之助",
      "style": "差し",
      "comment": "近走は4〜9番手の中団で運ぶ。芝戦3走あり"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 4,
+     "bracket": 2,
      "name": "ドンレパルス",
      "jockey": "小崎綾也",
      "style": "差し〜追い込み",
      "comment": "近走は3〜14番手と幅がある"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 6,
+     "bracket": 3,
      "name": "ファムエレガンテ",
      "jockey": "鮫島駿",
      "style": "逃げ〜先行",
      "comment": "近走は1〜5番手で運び、ハナを切ったこともある"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 5,
+     "bracket": 3,
      "name": "プレゼンティーア",
      "jockey": "松本大輝",
      "style": "逃げ〜先行",
      "comment": "近走は1〜4番手の好位で運び、ハナを切ることが多い"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 12,
+     "bracket": 6,
      "name": "ポールセン",
      "jockey": "田口貫太",
      "style": "逃げ〜先行",
      "comment": "近走は1〜3番手で運び、ハナを切ることが多い"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 16,
+     "bracket": 8,
      "name": "マニバドラ",
      "jockey": "松若風馬",
      "style": "逃げ〜先行",
      "comment": "近走は1〜8番手と幅があり、ハナを切ることが多い"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 1,
+     "bracket": 1,
      "name": "ムーヴ",
      "jockey": "西村淳也",
      "style": "追い込み",
      "comment": "近走は10〜16番手の後方で運ぶ"
     },
     {
-     "number": null,
-     "bracket": null,
+     "number": 3,
+     "bracket": 2,
      "name": "メイショウホウレン",
      "jockey": "浜中俊",
      "style": "逃げ〜先行",
