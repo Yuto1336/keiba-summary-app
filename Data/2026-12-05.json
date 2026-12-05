@@ -1,0 +1,5125 @@
+{
+ "date": "2026-12-05",
+ "summary": [
+  "対象: 中山・阪神・中京の3場 全36レース（全馬の着順・人気・騎手・通過順・上がり3F付き）",
+  "勝ち馬の脚質内訳（36レース）: 先行型 29勝 / 差し型 4勝 / 追い込み型 3勝 — 全体としては「前の組が圧倒的に強い日」。中山は先行11勝・差し0勝・追い込み1勝、阪神は先行8勝・差し3勝・追い込み1勝、中京は先行10勝・差し1勝・追い込み1勝と、3場とも先行優勢だった。",
+  "馬場: 中山は晴・芝良・ダート良。阪神は晴・芝良・ダート稍重。中京は晴・芝良・ダート良（ただし1〜3Rはダート稍重、12R時点の天候表示は曇）。",
+  "重賞: 中山11R 第60回スポーツニッポン賞ステイヤーズステークス（GII）は4番人気ローシャムパークが好位から抜け出し、2着チャックネイト、3着パンジャ。阪神11R 第79回鳴尾記念（GIII）は6番人気レディネスが2番手から抜け出し、2着ホウオウビスケッツ、3着は15番人気ヤマニンブークリエの大波乱。詳細は各レース欄参照。",
+  "波乱: 中山2Rは3連単190,190円、中山8Rは3連単480,670円、阪神3Rは3連単151,000円、阪神9Rは3連単215,010円、阪神11Rは3連単547,600円、阪神12Rは3連単352,190円、中京3Rは3連単106,390円、中京4Rは3連単408,830円、中京10Rは3連単190,810円、中山11Rは3連単111,850円の大波乱。",
+  "その他: 阪神7Rは10番レーンアジリティが最後の直線で心房細動のため競走中止。中京7Rは10着同着（12番ディーエストッキーと13番ペイシャクロス）。中京10Rは6番ヴァンアグレアブルが競走中止。中山8Rは4番アドアプローズが馬場入場後疾病のため競走除外。出走取消はなし。"
+ ],
+ "races": [
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 1,
+   "raceName": "サラ系2歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "courseTrait": "ダート短距離は先行有利が基本。中山ダ1200はスタートから1コーナーまでが短く、流れに乗れた先行組が強い",
+   "raceFlow": "ペースはハイ（テン3F 35.0／上がり3F 36.9）。逃げた5番は3着に粘り、好位の1番人気ケッパレが抜け出す先行決着",
+   "winnerStyle": "先行型（通過3-2番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 7,
+     "name": "ケッパレ",
+     "popularity": 1,
+     "jockey": "横山和生",
+     "passing": "3-2",
+     "last3f": "36.6",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 6,
+     "name": "リュウノタキノボリ",
+     "popularity": 4,
+     "jockey": "松岡正海",
+     "passing": "5-5",
+     "last3f": "36.4",
+     "comment": "好位から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 5,
+     "name": "シュネルアステリア",
+     "popularity": 5,
+     "jockey": "木幡巧也",
+     "passing": "1-1",
+     "last3f": "37.2",
+     "comment": "逃げて粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 10,
+     "name": "トラストヨシノブ",
+     "popularity": 3,
+     "jockey": "吉田豊",
+     "passing": "3-2",
+     "last3f": "37.2",
+     "comment": "先行して粘り4着"
+    },
+    {
+     "finish": "5",
+     "number": 9,
+     "name": "ルスデルカミーノ",
+     "popularity": 2,
+     "jockey": "大野拓弥",
+     "passing": "2-2",
+     "last3f": "37.3",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 2,
+     "name": "ポケットブック",
+     "popularity": 9,
+     "jockey": "杉原誠人",
+     "passing": "8-8",
+     "last3f": "37.4",
+     "comment": "中団から伸びて6着"
+    },
+    {
+     "finish": "7",
+     "number": 1,
+     "name": "タマモチーキー",
+     "popularity": 8,
+     "jockey": "菊沢一樹",
+     "passing": "10-10",
+     "last3f": "37.5",
+     "comment": "後方から追い上げ7着"
+    },
+    {
+     "finish": "8",
+     "number": 3,
+     "name": "ヴォルールドクール",
+     "popularity": 7,
+     "jockey": "荻野極",
+     "passing": "8-7",
+     "last3f": "38.2",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "9",
+     "number": 4,
+     "name": "トルタネーラ",
+     "popularity": 12,
+     "jockey": "木幡育也",
+     "passing": "10-10",
+     "last3f": "38.0",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "10",
+     "number": 8,
+     "name": "アップルザビート",
+     "popularity": 10,
+     "jockey": "木幡初也",
+     "passing": "5-6",
+     "last3f": "39.9",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "11",
+     "number": 11,
+     "name": "ドンドキリシマ",
+     "popularity": 11,
+     "jockey": "遠藤汰月",
+     "passing": "7-8",
+     "last3f": "40.6",
+     "comment": "中団から後退"
+    },
+    {
+     "finish": "12",
+     "number": 13,
+     "name": "アフォーダビリティ",
+     "popularity": 13,
+     "jockey": "柴田大知",
+     "passing": "12-12",
+     "last3f": "39.9",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "13",
+     "number": 12,
+     "name": "フェザリー",
+     "popularity": 6,
+     "jockey": "長浜鴻緒",
+     "passing": "13-13",
+     "last3f": "39.4",
+     "comment": "終始最後方で最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 2,
+   "raceName": "サラ系2歳未勝利（牝）",
+   "surface": "ダート",
+   "distance": 1800,
+   "courseTrait": "ダート中距離は先行有利が基本。中山ダ1800はコーナーがきつく、ペースが落ち着けば好位組が残りやすい",
+   "raceFlow": "ペースはミドル（テン3F 37.8／上がり3F 39.1）。逃げた7番人気リアンフィルが1番人気ルージュロマーナの追撃を振り切る逃げ切り勝ち。3連単190,190円の大波乱",
+   "winnerStyle": "先行型（通過1-1-1-2番手、逃げて粘り切った）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 2,
+     "name": "リアンフィル",
+     "popularity": 7,
+     "jockey": "菊沢一樹",
+     "passing": "1-1-1-2",
+     "last3f": "39.1",
+     "comment": "逃げ切り勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 8,
+     "name": "ルージュロマーナ",
+     "popularity": 1,
+     "jockey": "横山和生",
+     "passing": "2-2-2-1",
+     "last3f": "39.0",
+     "comment": "番手追走も直線で及ばず2着"
+    },
+    {
+     "finish": "3",
+     "number": 4,
+     "name": "エンドレスリピート",
+     "popularity": 6,
+     "jockey": "戸崎圭太",
+     "passing": "5-5-6-5",
+     "last3f": "39.3",
+     "comment": "中団から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 5,
+     "name": "スカーレットクラン",
+     "popularity": 3,
+     "jockey": "武藤雅",
+     "passing": "9-10-10-8",
+     "last3f": "39.1",
+     "comment": "後方から追い上げ4着"
+    },
+    {
+     "finish": "5",
+     "number": 11,
+     "name": "マルスレジーナ",
+     "popularity": 2,
+     "jockey": "ルメール",
+     "passing": "6-6-4-4",
+     "last3f": "39.6",
+     "comment": "好位から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 1,
+     "name": "サンプラザマツモト",
+     "popularity": 9,
+     "jockey": "木幡初也",
+     "passing": "8-7-8-9",
+     "last3f": "39.3",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "7",
+     "number": 7,
+     "name": "コーズダンサー",
+     "popularity": 5,
+     "jockey": "プーシャン",
+     "passing": "7-8-7-6",
+     "last3f": "39.6",
+     "comment": "中団から伸びて7着"
+    },
+    {
+     "finish": "8",
+     "number": 9,
+     "name": "オペレッタテソーロ",
+     "popularity": 8,
+     "jockey": "丹内祐次",
+     "passing": "3-3-3-3",
+     "last3f": "40.1",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "9",
+     "number": 3,
+     "name": "ゴクラクチョウカ",
+     "popularity": 11,
+     "jockey": "黛弘人",
+     "passing": "4-4-5-7",
+     "last3f": "40.2",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "10",
+     "number": 10,
+     "name": "ファルコシニョーラ",
+     "popularity": 4,
+     "jockey": "荻野極",
+     "passing": "11-9-9-10",
+     "last3f": "40.3",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "11",
+     "number": 6,
+     "name": "オーケーマドンナ",
+     "popularity": 10,
+     "jockey": "佐藤翔馬",
+     "passing": "10-11-11-11",
+     "last3f": "40.5",
+     "comment": "終始後方で最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 3,
+   "raceName": "サラ系2歳未勝利",
+   "surface": "芝",
+   "distance": 1600,
+   "courseTrait": "中山芝1600は外回りで直線が長く、末脚勝負になりやすい。スローなら前の組も残る",
+   "raceFlow": "ペースはミドル（テン3F 35.0／上がり3F 34.7）。逃げた7番は11着に沈み、好位の2番人気スターマインが抜け出す先行決着",
+   "winnerStyle": "先行型（通過4-5-5番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 9,
+     "name": "スターマイン",
+     "popularity": 2,
+     "jockey": "ムーア",
+     "passing": "4-5-5",
+     "last3f": "34.4",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 10,
+     "name": "フォンターナドーロ",
+     "popularity": 5,
+     "jockey": "菊沢一樹",
+     "passing": "2-2-2",
+     "last3f": "34.9",
+     "comment": "先行して粘り2着"
+    },
+    {
+     "finish": "3",
+     "number": 3,
+     "name": "ソウカイファンキー",
+     "popularity": 1,
+     "jockey": "横山武史",
+     "passing": "3-4-4",
+     "last3f": "34.8",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 5,
+     "name": "プラティナライヴァ",
+     "popularity": 11,
+     "jockey": "津村明秀",
+     "passing": "7-9-7",
+     "last3f": "34.7",
+     "comment": "中団から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 2,
+     "name": "チェンジオブペース",
+     "popularity": 3,
+     "jockey": "菅原明良",
+     "passing": "6-8-6",
+     "last3f": "34.9",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 4,
+     "name": "ジャストゴーイング",
+     "popularity": 4,
+     "jockey": "三浦皇成",
+     "passing": "13-13-12",
+     "last3f": "34.6",
+     "comment": "後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 16,
+     "name": "トーセンマライカ",
+     "popularity": 9,
+     "jockey": "丹内祐次",
+     "passing": "5-3-3",
+     "last3f": "35.5",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "8",
+     "number": 8,
+     "name": "ゾネンバーデン",
+     "popularity": 12,
+     "jockey": "柴田大知",
+     "passing": "8-10-11",
+     "last3f": "35.2",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "9",
+     "number": 14,
+     "name": "テリオスブギ",
+     "popularity": 7,
+     "jockey": "戸崎圭太",
+     "passing": "15-14-14",
+     "last3f": "34.5",
+     "comment": "後方から追い上げ9着"
+    },
+    {
+     "finish": "10",
+     "number": 12,
+     "name": "ソニックウェーブ",
+     "popularity": 14,
+     "jockey": "松岡正海",
+     "passing": "9-6-8",
+     "last3f": "35.5",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "11",
+     "number": 7,
+     "name": "マーズワース",
+     "popularity": 8,
+     "jockey": "石橋脩",
+     "passing": "1-1-1",
+     "last3f": "36.1",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "12",
+     "number": 1,
+     "name": "フレンドクール",
+     "popularity": 15,
+     "jockey": "水沼元輝",
+     "passing": "10-12-10",
+     "last3f": "35.4",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "13",
+     "number": 13,
+     "name": "ランドフォートレス",
+     "popularity": 10,
+     "jockey": "大野拓弥",
+     "passing": "12-7-9",
+     "last3f": "36.2",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "14",
+     "number": 15,
+     "name": "ケイツーロチ",
+     "popularity": 16,
+     "jockey": "遠藤汰月",
+     "passing": "14-15-15",
+     "last3f": "35.4",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "15",
+     "number": 11,
+     "name": "サウザンボム",
+     "popularity": 13,
+     "jockey": "長浜鴻緒",
+     "passing": "16-16-16",
+     "last3f": "35.0",
+     "comment": "終始最後方"
+    },
+    {
+     "finish": "16",
+     "number": 6,
+     "name": "コスモティタノ",
+     "popularity": 6,
+     "jockey": "プーシャン",
+     "passing": "11-11-13",
+     "last3f": "37.8",
+     "comment": "中団から直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 4,
+   "raceName": "サラ系2歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "courseTrait": "ダート中距離は先行有利が基本。中山ダ1800はコーナーがきつく、ペースが落ち着けば好位組が残りやすい",
+   "raceFlow": "ペースはハイ（テン3F 36.3／上がり3F 39.7）。ハイペースで逃げ・先行が崩れ、4コーナーで2番手まで進出した3番人気ミリオが抜け出す先行決着。3連単67,450円",
+   "winnerStyle": "先行型（通過10-11-4-2番手、4コーナー2番手から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 1,
+     "name": "ミリオ",
+     "popularity": 3,
+     "jockey": "三浦皇成",
+     "passing": "10-11-4-2",
+     "last3f": "39.6",
+     "comment": "中団から差し切って勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 7,
+     "name": "キャスバルキック",
+     "popularity": 7,
+     "jockey": "松岡正海",
+     "passing": "11-10-9-9",
+     "last3f": "39.0",
+     "comment": "後方から追い込んで2着"
+    },
+    {
+     "finish": "3",
+     "number": 9,
+     "name": "ニシノイブシギン",
+     "popularity": 2,
+     "jockey": "菅原明良",
+     "passing": "9-9-8-8",
+     "last3f": "39.3",
+     "comment": "後方から追い上げ3着"
+    },
+    {
+     "finish": "4",
+     "number": 4,
+     "name": "ルボワ",
+     "popularity": 1,
+     "jockey": "横山武史",
+     "passing": "7-7-6-6",
+     "last3f": "39.7",
+     "comment": "中団から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 2,
+     "name": "コスモスピログラフ",
+     "popularity": 8,
+     "jockey": "柴田大知",
+     "passing": "6-6-7-7",
+     "last3f": "39.7",
+     "comment": "好位から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 8,
+     "name": "リキマル",
+     "popularity": 6,
+     "jockey": "菊沢一樹",
+     "passing": "5-4-5-4",
+     "last3f": "40.2",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "7",
+     "number": 10,
+     "name": "ブロンクス",
+     "popularity": 5,
+     "jockey": "丹内祐次",
+     "passing": "3-3-3-1",
+     "last3f": "40.7",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "8",
+     "number": 5,
+     "name": "モッキンバード",
+     "popularity": 11,
+     "jockey": "長浜鴻緒",
+     "passing": "8-8-10-10",
+     "last3f": "40.6",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "9",
+     "number": 3,
+     "name": "ビタークレス",
+     "popularity": 9,
+     "jockey": "木幡巧也",
+     "passing": "2-2-2-5",
+     "last3f": "42.3",
+     "comment": "先行したが直線で大失速"
+    },
+    {
+     "finish": "10",
+     "number": 11,
+     "name": "ロックフォール",
+     "popularity": 10,
+     "jockey": "江田照男",
+     "passing": "1-1-1-3",
+     "last3f": "42.5",
+     "comment": "逃げたが直線で大失速"
+    },
+    {
+     "finish": "11",
+     "number": 6,
+     "name": "エコロゴッド",
+     "popularity": 4,
+     "jockey": "荻野極",
+     "passing": "4-5-11-11",
+     "last3f": "41.1",
+     "comment": "好位も直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 5,
+   "raceName": "サラ系2歳新馬（メイクデビュー中山）",
+   "surface": "芝",
+   "distance": 2000,
+   "courseTrait": "中山芝2000は内回りでコーナーが多く、直線も短め。先行・好位が有利で、後方からの追い込みは届きにくい",
+   "raceFlow": "ペースはスロー（テン3F 36.9／上がり3F 35.1）。逃げた10番は9着に沈み、3コーナーで先頭に立った4番人気フロントページが押し切る先行決着",
+   "winnerStyle": "先行型（通過9-9-1-1番手、3コーナーで先頭に立って押し切った）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 6,
+     "name": "フロントページ",
+     "popularity": 4,
+     "jockey": "横山武史",
+     "passing": "9-9-1-1",
+     "last3f": "35.1",
+     "comment": "3コーナーで先頭に立ち押し切って勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 4,
+     "name": "サンリットブーケ",
+     "popularity": 2,
+     "jockey": "ムーア",
+     "passing": "3-3-4-3",
+     "last3f": "34.9",
+     "comment": "好位から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 3,
+     "name": "サンクリストヴァン",
+     "popularity": 6,
+     "jockey": "戸崎圭太",
+     "passing": "7-7-6-7",
+     "last3f": "34.8",
+     "comment": "中団から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 8,
+     "name": "エデンクライマー",
+     "popularity": 8,
+     "jockey": "津村明秀",
+     "passing": "8-8-9-9",
+     "last3f": "34.6",
+     "comment": "後方から追い上げ4着"
+    },
+    {
+     "finish": "5",
+     "number": 9,
+     "name": "ディノフェリス",
+     "popularity": 1,
+     "jockey": "ルメール",
+     "passing": "2-2-5-5",
+     "last3f": "35.3",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 2,
+     "name": "ラエスペーロ",
+     "popularity": 7,
+     "jockey": "杉原誠人",
+     "passing": "10-10-10-10",
+     "last3f": "34.6",
+     "comment": "終始最後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 1,
+     "name": "クインテッサ",
+     "popularity": 9,
+     "jockey": "武藤雅",
+     "passing": "6-6-7-6",
+     "last3f": "35.5",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "8",
+     "number": 7,
+     "name": "ピコレモン",
+     "popularity": 3,
+     "jockey": "三浦皇成",
+     "passing": "5-5-3-4",
+     "last3f": "36.7",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "9",
+     "number": 10,
+     "name": "ソルティエタニティ",
+     "popularity": 5,
+     "jockey": "横山和生",
+     "passing": "1-1-2-2",
+     "last3f": "37.1",
+     "comment": "逃げたが直線で大失速"
+    },
+    {
+     "finish": "10",
+     "number": 5,
+     "name": "ロードン",
+     "popularity": 10,
+     "jockey": "丹内祐次",
+     "passing": "4-4-8-8",
+     "last3f": "37.2",
+     "comment": "好位も直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 6,
+   "raceName": "サラ系2歳新馬（メイクデビュー中山）",
+   "surface": "ダート",
+   "distance": 1800,
+   "courseTrait": "ダート中距離は先行有利が基本。中山ダ1800はコーナーがきつく、ペースが落ち着けば好位組が残りやすい",
+   "raceFlow": "ペースはミドル（テン3F 38.1／上がり3F 38.4）。逃げた11番は6着に沈み、2番手追走の2番人気ワイングラスビーチが抜け出す先行決着",
+   "winnerStyle": "先行型（通過2-2-2-2番手、2番手追走から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 12,
+     "name": "ワイングラスビーチ",
+     "popularity": 2,
+     "jockey": "横山武史",
+     "passing": "2-2-2-2",
+     "last3f": "38.3",
+     "comment": "2番手追走から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 10,
+     "name": "ブランレガーロ",
+     "popularity": 5,
+     "jockey": "大野拓弥",
+     "passing": "6-7-6-6",
+     "last3f": "38.4",
+     "comment": "中団から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 4,
+     "name": "アンニンチャン",
+     "popularity": 4,
+     "jockey": "木幡巧也",
+     "passing": "11-11-8-8",
+     "last3f": "38.1",
+     "comment": "後方から追い上げ3着"
+    },
+    {
+     "finish": "4",
+     "number": 6,
+     "name": "ツリートッパー",
+     "popularity": 1,
+     "jockey": "戸崎圭太",
+     "passing": "4-4-3-3",
+     "last3f": "38.7",
+     "comment": "先行して粘り4着"
+    },
+    {
+     "finish": "5",
+     "number": 8,
+     "name": "アーヴディレージュ",
+     "popularity": 8,
+     "jockey": "田辺裕信",
+     "passing": "9-9-7-7",
+     "last3f": "38.9",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 11,
+     "name": "ニューマン",
+     "popularity": 3,
+     "jockey": "横山和生",
+     "passing": "1-1-1-1",
+     "last3f": "39.8",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "7",
+     "number": 3,
+     "name": "エコロジャンヌ",
+     "popularity": 6,
+     "jockey": "菅原明良",
+     "passing": "3-3-4-4",
+     "last3f": "39.8",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "8",
+     "number": 1,
+     "name": "デルマシナノ",
+     "popularity": 12,
+     "jockey": "木幡育也",
+     "passing": "12-12-10-9",
+     "last3f": "39.1",
+     "comment": "後方から追い上げ8着"
+    },
+    {
+     "finish": "9",
+     "number": 9,
+     "name": "アニマルセンス",
+     "popularity": 10,
+     "jockey": "横山琉人",
+     "passing": "5-5-5-5",
+     "last3f": "41.0",
+     "comment": "中団から直線で失速"
+    },
+    {
+     "finish": "10",
+     "number": 2,
+     "name": "マルコチョール",
+     "popularity": 11,
+     "jockey": "黛弘人",
+     "passing": "10-10-12-12",
+     "last3f": "40.5",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "11",
+     "number": 7,
+     "name": "モリガクブレイン",
+     "popularity": 9,
+     "jockey": "丹内祐次",
+     "passing": "7-6-9-10",
+     "last3f": "41.6",
+     "comment": "中団から後退"
+    },
+    {
+     "finish": "12",
+     "number": 5,
+     "name": "ホッコーエテルネル",
+     "popularity": 7,
+     "jockey": "長浜鴻緒",
+     "passing": "8-8-11-11",
+     "last3f": "41.1",
+     "comment": "中団から直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 7,
+   "raceName": "サラ系3歳以上",
+   "surface": "ダート",
+   "distance": 1200,
+   "courseTrait": "ダート短距離は先行有利が基本。中山ダ1200はスタートから1コーナーまでが短く、流れに乗れた先行組が強い",
+   "raceFlow": "ペースはハイ（テン3F 33.8／上がり3F 37.3）。逃げた1番は7着に沈み、好位の2番人気シェリアドレが抜け出す先行決着。12番人気ケイツープラが3着に入り3連単75,430円",
+   "winnerStyle": "先行型（通過4-2番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 8,
+     "name": "シェリアドレ",
+     "popularity": 2,
+     "jockey": "荻野極",
+     "passing": "4-2",
+     "last3f": "37.1",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 7,
+     "name": "ブーケドリス",
+     "popularity": 1,
+     "jockey": "三浦皇成",
+     "passing": "3-4",
+     "last3f": "37.2",
+     "comment": "先行して粘ったが2着"
+    },
+    {
+     "finish": "3",
+     "number": 3,
+     "name": "ケイツープラ",
+     "popularity": 12,
+     "jockey": "佐藤翔馬",
+     "passing": "11-10",
+     "last3f": "36.7",
+     "comment": "中団から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 6,
+     "name": "チケットトゥヘブン",
+     "popularity": 10,
+     "jockey": "横山琉人",
+     "passing": "7-7",
+     "last3f": "37.0",
+     "comment": "中団から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 4,
+     "name": "トモジャシーマ",
+     "popularity": 4,
+     "jockey": "津村明秀",
+     "passing": "12-13",
+     "last3f": "36.9",
+     "comment": "後方から追い上げ5着"
+    },
+    {
+     "finish": "6",
+     "number": 15,
+     "name": "トニケンサンバ",
+     "popularity": 11,
+     "jockey": "木幡巧也",
+     "passing": "15-12",
+     "last3f": "36.7",
+     "comment": "後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 1,
+     "name": "ラルフテソーロ",
+     "popularity": 6,
+     "jockey": "丹内祐次",
+     "passing": "1-1",
+     "last3f": "37.8",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "8",
+     "number": 13,
+     "name": "ミッキーサウザンド",
+     "popularity": 3,
+     "jockey": "横山武史",
+     "passing": "5-5",
+     "last3f": "37.6",
+     "comment": "好位も直線で伸び欠く"
+    },
+    {
+     "finish": "9",
+     "number": 5,
+     "name": "ベアハンドキャッチ",
+     "popularity": 7,
+     "jockey": "大野拓弥",
+     "passing": "14-16",
+     "last3f": "37.0",
+     "comment": "後方から追い上げ9着"
+    },
+    {
+     "finish": "10",
+     "number": 9,
+     "name": "オオゾラヒバリ",
+     "popularity": 14,
+     "jockey": "杉原誠人",
+     "passing": "16-14",
+     "last3f": "36.9",
+     "comment": "終始後方から追い上げ10着"
+    },
+    {
+     "finish": "11",
+     "number": 10,
+     "name": "バルジール",
+     "popularity": 5,
+     "jockey": "田辺裕信",
+     "passing": "9-8",
+     "last3f": "37.5",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "12",
+     "number": 14,
+     "name": "コウジハラ",
+     "popularity": 8,
+     "jockey": "戸崎圭太",
+     "passing": "8-9",
+     "last3f": "37.9",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "13",
+     "number": 2,
+     "name": "ガルディーノ",
+     "popularity": 9,
+     "jockey": "菊沢一樹",
+     "passing": "2-3",
+     "last3f": "38.4",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "14",
+     "number": 11,
+     "name": "ヌクレオチド",
+     "popularity": 13,
+     "jockey": "柴田大知",
+     "passing": "10-11",
+     "last3f": "38.3",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "15",
+     "number": 16,
+     "name": "アイランドピーク",
+     "popularity": 16,
+     "jockey": "水沼元輝",
+     "passing": "13-15",
+     "last3f": "38.7",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "16",
+     "number": 12,
+     "name": "ゴールドシャーク",
+     "popularity": 15,
+     "jockey": "江田照男",
+     "passing": "6-6",
+     "last3f": "39.7",
+     "comment": "好位も直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 8,
+   "raceName": "イルミネーションジャンプステークス",
+   "surface": "障害",
+   "distance": 3570,
+   "courseTrait": "長距離の障害戦で、スタミナと飛越の巧拙が問われるコース",
+   "raceFlow": "障害戦のためペース表示なし。逃げた7番は10着に沈み、後方から進出した6番人気ブラックバラードが差し切る追い込み決着。3連単480,670円の大波乱。4番アドアプローズは馬場入場後疾病のため競走除外",
+   "winnerStyle": "追い込み型（通過8-8-9-9番手、後方から直線で差し切った）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 8,
+     "name": "ブラックバラード",
+     "popularity": 6,
+     "jockey": "伴啓太",
+     "passing": "8-8-9-9",
+     "last3f": "13.4",
+     "comment": "後方から差し切って勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 10,
+     "name": "ヴェストラン",
+     "popularity": 9,
+     "jockey": "小坂忠士",
+     "passing": "7-7-4-4",
+     "last3f": "13.4",
+     "comment": "好位から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 2,
+     "name": "メイショウソムリエ",
+     "popularity": 5,
+     "jockey": "大江原圭",
+     "passing": "2-2-1-1",
+     "last3f": "13.4",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 5,
+     "name": "ヴェールランス",
+     "popularity": 3,
+     "jockey": "五十嵐雄祐",
+     "passing": "9-9-7-7",
+     "last3f": "13.4",
+     "comment": "中団から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 1,
+     "name": "ネビーイーム",
+     "popularity": 1,
+     "jockey": "小牧加矢太",
+     "passing": "4-5-8-8",
+     "last3f": "13.4",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 6,
+     "name": "アトラクティーボ",
+     "popularity": 7,
+     "jockey": "坂口智康",
+     "passing": "5-3-3-3",
+     "last3f": "13.4",
+     "comment": "好位から伸びて6着"
+    },
+    {
+     "finish": "7",
+     "number": 9,
+     "name": "ヒットアンドロール",
+     "popularity": 12,
+     "jockey": "江田勇亮",
+     "passing": "11-11-10-10",
+     "last3f": "13.4",
+     "comment": "後方から追い上げ7着"
+    },
+    {
+     "finish": "8",
+     "number": 3,
+     "name": "シャンデルナゴル",
+     "popularity": 8,
+     "jockey": "中村将之",
+     "passing": "3-4-5-5",
+     "last3f": "13.4",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "9",
+     "number": 12,
+     "name": "アンクルブラック",
+     "popularity": 2,
+     "jockey": "高田潤",
+     "passing": "6-6-6-6",
+     "last3f": "13.5",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "10",
+     "number": 7,
+     "name": "コンテナワールド",
+     "popularity": 4,
+     "jockey": "井上敏樹",
+     "passing": "1-1-2-2",
+     "last3f": "13.5",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "11",
+     "number": 11,
+     "name": "メイショウソウセキ",
+     "popularity": 10,
+     "jockey": "難波剛健",
+     "passing": "10-10-11-11",
+     "last3f": "13.5",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "12",
+     "number": 13,
+     "name": "カルマンフィルター",
+     "popularity": 11,
+     "jockey": "水沼元輝",
+     "passing": "12-12-12-12",
+     "last3f": "13.9",
+     "comment": "終始最後方で最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 9,
+   "raceName": "葉牡丹賞",
+   "surface": "芝",
+   "distance": 2000,
+   "courseTrait": "中山芝2000は内回りでコーナーが多く、直線も短め。先行・好位が有利で、後方からの追い込みは届きにくい",
+   "raceFlow": "ペースはスロー（テン3F 35.9／上がり3F 34.4）。逃げた2番は5着に粘り、2番手追走の4番人気ホウオウワールドが抜け出す先行決着",
+   "winnerStyle": "先行型（通過2-2-2-2番手、2番手追走から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 3,
+     "name": "ホウオウワールド",
+     "popularity": 4,
+     "jockey": "プーシャン",
+     "passing": "2-2-2-2",
+     "last3f": "34.3",
+     "comment": "2番手追走から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 7,
+     "name": "タッカーヴィーナス",
+     "popularity": 7,
+     "jockey": "津村明秀",
+     "passing": "8-9-9-9",
+     "last3f": "33.8",
+     "comment": "後方から最速の上がりで追い込んで2着"
+    },
+    {
+     "finish": "3",
+     "number": 4,
+     "name": "トーセンマスラオ",
+     "popularity": 3,
+     "jockey": "菊沢一樹",
+     "passing": "5-5-4-4",
+     "last3f": "34.4",
+     "comment": "好位から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 9,
+     "name": "ネオロマーネ",
+     "popularity": 5,
+     "jockey": "横山武史",
+     "passing": "3-4-5-5",
+     "last3f": "34.7",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "5",
+     "number": 2,
+     "name": "ジーフォーリア",
+     "popularity": 6,
+     "jockey": "荻野極",
+     "passing": "1-1-1-1",
+     "last3f": "34.9",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "6",
+     "number": 8,
+     "name": "ヴェトロテンペスタ",
+     "popularity": 1,
+     "jockey": "ルメール",
+     "passing": "6-6-6-6",
+     "last3f": "34.4",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "7",
+     "number": 5,
+     "name": "シュテルンライト",
+     "popularity": 8,
+     "jockey": "菅原明良",
+     "passing": "7-7-7-7",
+     "last3f": "34.4",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "8",
+     "number": 1,
+     "name": "マイネルラビリンス",
+     "popularity": 9,
+     "jockey": "丹内祐次",
+     "passing": "4-3-3-3",
+     "last3f": "34.8",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "9",
+     "number": 6,
+     "name": "ノドゥス",
+     "popularity": 2,
+     "jockey": "ムーア",
+     "passing": "9-8-8-8",
+     "last3f": "34.8",
+     "comment": "終始後方で最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 10,
+   "raceName": "鹿島特別",
+   "surface": "ダート",
+   "distance": 1800,
+   "courseTrait": "ダート中距離は先行有利が基本。中山ダ1800はコーナーがきつく、ペースが落ち着けば好位組が残りやすい",
+   "raceFlow": "ペースはミドル（テン3F 36.7／上がり3F 37.8）。逃げた1番人気ミスターキャンベラが8馬身差で押し切る逃げ切り勝ち。上位人気順通りの決着で3連単1,130円",
+   "winnerStyle": "先行型（通過1-1-1-1番手、終始先頭の逃げ切り）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 4,
+     "name": "ミスターキャンベラ",
+     "popularity": 1,
+     "jockey": "横山武史",
+     "passing": "1-1-1-1",
+     "last3f": "37.8",
+     "comment": "逃げ切り勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 1,
+     "name": "ドゥマーヴェリック",
+     "popularity": 2,
+     "jockey": "ルメール",
+     "passing": "3-2-2-2",
+     "last3f": "39.0",
+     "comment": "番手追走も直線で及ばず2着"
+    },
+    {
+     "finish": "3",
+     "number": 11,
+     "name": "アイファーシャドー",
+     "popularity": 5,
+     "jockey": "丹内祐次",
+     "passing": "9-9-8-6",
+     "last3f": "38.3",
+     "comment": "後方から追い込んで3着"
+    },
+    {
+     "finish": "4",
+     "number": 2,
+     "name": "マンダリンボレロ",
+     "popularity": 6,
+     "jockey": "松岡正海",
+     "passing": "5-5-6-7",
+     "last3f": "39.4",
+     "comment": "好位から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 6,
+     "name": "マリンバンカー",
+     "popularity": 8,
+     "jockey": "木幡育也",
+     "passing": "7-7-7-8",
+     "last3f": "39.4",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "6",
+     "number": 10,
+     "name": "レイヤードレッド",
+     "popularity": 4,
+     "jockey": "菅原明良",
+     "passing": "8-8-9-9",
+     "last3f": "39.4",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "7",
+     "number": 9,
+     "name": "ジオパーククラウン",
+     "popularity": 11,
+     "jockey": "菊沢一樹",
+     "passing": "11-11-11-11",
+     "last3f": "38.9",
+     "comment": "終始最後方から追い上げ7着"
+    },
+    {
+     "finish": "8",
+     "number": 5,
+     "name": "エーリアル",
+     "popularity": 7,
+     "jockey": "杉原誠人",
+     "passing": "2-3-3-3",
+     "last3f": "40.6",
+     "comment": "先行したが直線で大失速"
+    },
+    {
+     "finish": "9",
+     "number": 8,
+     "name": "コンティオ",
+     "popularity": 3,
+     "jockey": "横山和生",
+     "passing": "4-4-4-5",
+     "last3f": "40.5",
+     "comment": "先行したが直線で大失速"
+    },
+    {
+     "finish": "10",
+     "number": 7,
+     "name": "ルージュマローネ",
+     "popularity": 9,
+     "jockey": "大野拓弥",
+     "passing": "10-10-10-10",
+     "last3f": "39.5",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "11",
+     "number": 3,
+     "name": "セキテイオー",
+     "popularity": 10,
+     "jockey": "江田照男",
+     "passing": "6-6-5-4",
+     "last3f": "40.7",
+     "comment": "先行したが直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 11,
+   "raceName": "第60回スポーツニッポン賞ステイヤーズステークス（GII）",
+   "surface": "芝",
+   "distance": 3600,
+   "courseTrait": "中山芝3600は長距離戦でスタミナが問われる。ペース次第で先行も残る",
+   "raceFlow": "ペースはスロー（テン3F 37.1／上がり3F 34.3）。逃げた1番人気ホーエリートは4着に粘り、好位の4番人気ローシャムパークが抜け出す先行決着。3連単111,850円",
+   "winnerStyle": "先行型（通過5-5-2-2番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 9,
+     "name": "ローシャムパーク",
+     "popularity": 4,
+     "jockey": "ルメール",
+     "passing": "5-5-2-2",
+     "last3f": "34.2",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 8,
+     "name": "チャックネイト",
+     "popularity": 6,
+     "jockey": "ムーア",
+     "passing": "4-4-6-5",
+     "last3f": "34.5",
+     "comment": "好位から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 12,
+     "name": "パンジャ",
+     "popularity": 8,
+     "jockey": "田辺裕信",
+     "passing": "9-7-10-7",
+     "last3f": "34.2",
+     "comment": "中団から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 13,
+     "name": "ホーエリート",
+     "popularity": 1,
+     "jockey": "戸崎圭太",
+     "passing": "1-1-1-1",
+     "last3f": "34.9",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "5",
+     "number": 11,
+     "name": "コーチェラバレー",
+     "popularity": 2,
+     "jockey": "横山和生",
+     "passing": "2-3-4-3",
+     "last3f": "34.7",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 2,
+     "name": "シルブロン",
+     "popularity": 13,
+     "jockey": "武藤雅",
+     "passing": "12-12-12-12",
+     "last3f": "34.2",
+     "comment": "後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 1,
+     "name": "ゴールデンスナップ",
+     "popularity": 7,
+     "jockey": "浜中俊",
+     "passing": "9-10-8-7",
+     "last3f": "34.7",
+     "comment": "中団から伸びて7着"
+    },
+    {
+     "finish": "8",
+     "number": 14,
+     "name": "ショウナンラプンタ",
+     "popularity": 5,
+     "jockey": "プーシャン",
+     "passing": "2-2-2-3",
+     "last3f": "35.2",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "9",
+     "number": 4,
+     "name": "マイネルカンパーナ",
+     "popularity": 9,
+     "jockey": "津村明秀",
+     "passing": "11-11-11-11",
+     "last3f": "34.7",
+     "comment": "後方から追い上げ9着"
+    },
+    {
+     "finish": "10",
+     "number": 7,
+     "name": "メイショウブレゲ",
+     "popularity": 14,
+     "jockey": "石橋脩",
+     "passing": "14-14-15-13",
+     "last3f": "34.4",
+     "comment": "後方から追い上げ10着"
+    },
+    {
+     "finish": "11",
+     "number": 6,
+     "name": "ヴェルミセル",
+     "popularity": 11,
+     "jockey": "菅原明良",
+     "passing": "7-7-6-7",
+     "last3f": "35.2",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "12",
+     "number": 3,
+     "name": "ミラージュナイト",
+     "popularity": 3,
+     "jockey": "丹内祐次",
+     "passing": "7-7-4-5",
+     "last3f": "35.4",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "13",
+     "number": 10,
+     "name": "ブレイヴロッカー",
+     "popularity": 10,
+     "jockey": "荻野極",
+     "passing": "5-5-8-7",
+     "last3f": "35.2",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "14",
+     "number": 15,
+     "name": "コスモブッドレア",
+     "popularity": 15,
+     "jockey": "菊沢一樹",
+     "passing": "12-12-12-13",
+     "last3f": "36.3",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "15",
+     "number": 5,
+     "name": "メリオーレム",
+     "popularity": 12,
+     "jockey": "杉原誠人",
+     "passing": "15-15-12-13",
+     "last3f": "36.7",
+     "comment": "終始最後方で最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中山競馬場",
+   "raceNumber": 12,
+   "raceName": "サラ系3歳以上",
+   "surface": "芝",
+   "distance": 1200,
+   "courseTrait": "中山芝1200は内回りで直線が短く、先行・好位が有利。ペースが流れると中団からの差しも届く",
+   "raceFlow": "ペースはハイ（テン3F 33.0／上がり3F 34.5）。逃げた2番はクビ差2着に粘り、好位の8番人気レザンノワールが抜け出す先行決着。3連単65,930円",
+   "winnerStyle": "先行型（通過3-3番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 1,
+     "name": "レザンノワール",
+     "popularity": 8,
+     "jockey": "佐藤翔馬",
+     "passing": "3-3",
+     "last3f": "34.3",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 2,
+     "name": "マキシマムドライブ",
+     "popularity": 6,
+     "jockey": "菅原明良",
+     "passing": "1-1",
+     "last3f": "34.5",
+     "comment": "逃げて粘ったがクビ差2着"
+    },
+    {
+     "finish": "3",
+     "number": 4,
+     "name": "リヴァイ",
+     "popularity": 1,
+     "jockey": "ルメール",
+     "passing": "10-12",
+     "last3f": "33.9",
+     "comment": "後方から最速の上がりで追い込んで3着"
+    },
+    {
+     "finish": "4",
+     "number": 3,
+     "name": "ラミアメンテ",
+     "popularity": 2,
+     "jockey": "ムーア",
+     "passing": "7-9",
+     "last3f": "34.1",
+     "comment": "中団から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 15,
+     "name": "ビービーエフォート",
+     "popularity": 11,
+     "jockey": "横山武史",
+     "passing": "9-8",
+     "last3f": "34.2",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 13,
+     "name": "アイムインディ",
+     "popularity": 10,
+     "jockey": "大野拓弥",
+     "passing": "14-14",
+     "last3f": "34.0",
+     "comment": "後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 11,
+     "name": "スムースベルベット",
+     "popularity": 12,
+     "jockey": "嶋田純次",
+     "passing": "4-4",
+     "last3f": "34.7",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "8",
+     "number": 7,
+     "name": "イゾラフェリーチェ",
+     "popularity": 3,
+     "jockey": "プーシャン",
+     "passing": "6-7",
+     "last3f": "34.6",
+     "comment": "好位から伸びて8着"
+    },
+    {
+     "finish": "9",
+     "number": 8,
+     "name": "ホワイトドラゴン",
+     "popularity": 5,
+     "jockey": "横山和生",
+     "passing": "8-10",
+     "last3f": "34.5",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "10",
+     "number": 6,
+     "name": "ヴィヴァクラウン",
+     "popularity": 13,
+     "jockey": "木幡巧也",
+     "passing": "11-11",
+     "last3f": "34.4",
+     "comment": "後方から追い上げ10着"
+    },
+    {
+     "finish": "11",
+     "number": 12,
+     "name": "ホウオウブースター",
+     "popularity": 16,
+     "jockey": "長浜鴻緒",
+     "passing": "16-16",
+     "last3f": "34.1",
+     "comment": "終始最後方から追い上げ11着"
+    },
+    {
+     "finish": "12",
+     "number": 14,
+     "name": "トラスコンガーデン",
+     "popularity": 14,
+     "jockey": "江田照男",
+     "passing": "12-13",
+     "last3f": "34.6",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "13",
+     "number": 10,
+     "name": "ジャガード",
+     "popularity": 15,
+     "jockey": "吉田豊",
+     "passing": "15-15",
+     "last3f": "34.3",
+     "comment": "後方から追い上げ13着"
+    },
+    {
+     "finish": "14",
+     "number": 16,
+     "name": "ウィングブルー",
+     "popularity": 4,
+     "jockey": "戸崎圭太",
+     "passing": "5-5",
+     "last3f": "35.2",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "15",
+     "number": 5,
+     "name": "ハイヤーマーク",
+     "popularity": 7,
+     "jockey": "丹内祐次",
+     "passing": "13-15",
+     "last3f": "34.4",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "16",
+     "number": 9,
+     "name": "スターウェーブ",
+     "popularity": 9,
+     "jockey": "三浦皇成",
+     "passing": "2-2",
+     "last3f": "35.9",
+     "comment": "先行したが直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 1,
+   "raceName": "サラ系2歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "courseTrait": "ダート短距離は先行有利が基本。阪神ダ1400はスタートから1コーナーまでが短く、流れに乗れた先行組が強い",
+   "raceFlow": "ペースはハイ（テン3F 35.0／上がり3F 37.8）。逃げた2番は6着に沈み、2番手追走の2番人気ゴールデンレシオが抜け出す先行決着",
+   "winnerStyle": "先行型（通過2-2番手、2番手追走から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 4,
+     "name": "ゴールデンレシオ",
+     "popularity": 2,
+     "jockey": "柴田裕一郎",
+     "passing": "2-2",
+     "last3f": "37.8",
+     "comment": "2番手追走から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 10,
+     "name": "グラスアステール",
+     "popularity": 1,
+     "jockey": "武豊",
+     "passing": "9-7",
+     "last3f": "37.7",
+     "comment": "後方から追い込んで2着"
+    },
+    {
+     "finish": "3",
+     "number": 5,
+     "name": "ゴールドビスケッツ",
+     "popularity": 6,
+     "jockey": "田山",
+     "passing": "8-8",
+     "last3f": "37.5",
+     "comment": "中団から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 8,
+     "name": "ミンコフスキー",
+     "popularity": 4,
+     "jockey": "松山弘平",
+     "passing": "6-4",
+     "last3f": "38.0",
+     "comment": "好位から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 11,
+     "name": "トリオハピネス",
+     "popularity": 8,
+     "jockey": "川又賢治",
+     "passing": "3-3",
+     "last3f": "38.3",
+     "comment": "先行して粘り5着"
+    },
+    {
+     "finish": "6",
+     "number": 2,
+     "name": "グランヴァレイ",
+     "popularity": 3,
+     "jockey": "幸英明",
+     "passing": "1-1",
+     "last3f": "39.0",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "7",
+     "number": 7,
+     "name": "サンライズモロヘイ",
+     "popularity": 5,
+     "jockey": "岩田望来",
+     "passing": "11-9",
+     "last3f": "38.0",
+     "comment": "後方から追い上げ7着"
+    },
+    {
+     "finish": "8",
+     "number": 9,
+     "name": "パンジャケリー",
+     "popularity": 7,
+     "jockey": "マーカンド",
+     "passing": "5-6",
+     "last3f": "39.1",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "9",
+     "number": 3,
+     "name": "ラストモーメント",
+     "popularity": 11,
+     "jockey": "大久保友雅",
+     "passing": "4-5",
+     "last3f": "39.2",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "10",
+     "number": 1,
+     "name": "ウォーターテオ",
+     "popularity": 9,
+     "jockey": "飛田愛",
+     "passing": "7-10",
+     "last3f": "39.2",
+     "comment": "中団から後退"
+    },
+    {
+     "finish": "11",
+     "number": 6,
+     "name": "キタノメロディ",
+     "popularity": 10,
+     "jockey": "菱田裕二",
+     "passing": "10-11",
+     "last3f": "41.0",
+     "comment": "後方から伸びず最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 2,
+   "raceName": "サラ系2歳未勝利（牝）",
+   "surface": "芝",
+   "distance": 1600,
+   "courseTrait": "阪神芝1600は外回りで直線が長く、末脚勝負になりやすい。スローなら前の組も残る",
+   "raceFlow": "ペースはミドル（テン3F 35.1／上がり3F 34.6）。逃げた1番人気マーゴットマシェリが2.1/2馬身差で押し切る逃げ切り勝ち",
+   "winnerStyle": "先行型（通過1-1番手、終始先頭の逃げ切り）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 2,
+     "name": "マーゴットマシェリ",
+     "popularity": 1,
+     "jockey": "Ｃデムーロ",
+     "passing": "1-1",
+     "last3f": "34.6",
+     "comment": "逃げ切り勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 3,
+     "name": "レーヴドヒロイン",
+     "popularity": 2,
+     "jockey": "川田将雅",
+     "passing": "5-5",
+     "last3f": "34.5",
+     "comment": "中団から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 6,
+     "name": "トロフィーズ",
+     "popularity": 8,
+     "jockey": "松若風馬",
+     "passing": "4-4",
+     "last3f": "35.0",
+     "comment": "好位から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 13,
+     "name": "サウンドシェリー",
+     "popularity": 6,
+     "jockey": "武豊",
+     "passing": "6-6",
+     "last3f": "34.9",
+     "comment": "中団から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 14,
+     "name": "シャトンダンス",
+     "popularity": 5,
+     "jockey": "坂井瑠星",
+     "passing": "2-2",
+     "last3f": "35.4",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 12,
+     "name": "ハニーベル",
+     "popularity": 3,
+     "jockey": "西村淳也",
+     "passing": "10-7",
+     "last3f": "34.9",
+     "comment": "後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 1,
+     "name": "ジョリーエピキュア",
+     "popularity": 4,
+     "jockey": "松山弘平",
+     "passing": "11-11",
+     "last3f": "34.6",
+     "comment": "後方から追い上げ7着"
+    },
+    {
+     "finish": "8",
+     "number": 10,
+     "name": "ノンヴェドローラ",
+     "popularity": 13,
+     "jockey": "吉村誠之助",
+     "passing": "12-10",
+     "last3f": "34.8",
+     "comment": "後方から追い上げ8着"
+    },
+    {
+     "finish": "9",
+     "number": 7,
+     "name": "ディスクレタメンテ",
+     "popularity": 10,
+     "jockey": "田山",
+     "passing": "13-13",
+     "last3f": "34.6",
+     "comment": "後方から追い上げ9着"
+    },
+    {
+     "finish": "10",
+     "number": 9,
+     "name": "ミネットドール",
+     "popularity": 7,
+     "jockey": "幸英明",
+     "passing": "14-14",
+     "last3f": "34.6",
+     "comment": "終始最後方から追い上げ10着"
+    },
+    {
+     "finish": "11",
+     "number": 11,
+     "name": "テーオーハピネス",
+     "popularity": 9,
+     "jockey": "池添謙一",
+     "passing": "9-12",
+     "last3f": "34.8",
+     "comment": "中団から後退"
+    },
+    {
+     "finish": "12",
+     "number": 8,
+     "name": "ワンダールカ",
+     "popularity": 11,
+     "jockey": "川又賢治",
+     "passing": "8-9",
+     "last3f": "35.2",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "13",
+     "number": 5,
+     "name": "ヴァシロピタ",
+     "popularity": 12,
+     "jockey": "飛田愛",
+     "passing": "7-8",
+     "last3f": "35.8",
+     "comment": "中団から後退"
+    },
+    {
+     "finish": "14",
+     "number": 4,
+     "name": "ミリオンカラー",
+     "popularity": 14,
+     "jockey": "国分優作",
+     "passing": "3-3",
+     "last3f": "36.5",
+     "comment": "先行したが直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 3,
+   "raceName": "サラ系2歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "courseTrait": "ダート中距離は先行有利が基本。阪神ダ1800は1コーナーまでの距離が長く、ペースが落ち着けば好位組が残りやすい",
+   "raceFlow": "ペースはスロー（テン3F 37.3／上がり3F 36.7）。逃げた7番人気ソダンキュラが5馬身差で押し切る逃げ切り勝ち。1番人気ジュンヴァグネルは7着に沈み3連単151,000円の大波乱",
+   "winnerStyle": "先行型（通過1-1-1-1番手、終始先頭の逃げ切り）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 3,
+     "name": "ソダンキュラ",
+     "popularity": 7,
+     "jockey": "松若風馬",
+     "passing": "1-1-1-1",
+     "last3f": "36.7",
+     "comment": "逃げ切り勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 4,
+     "name": "ボビーザグレート",
+     "popularity": 5,
+     "jockey": "菱田裕二",
+     "passing": "9-9-9-4",
+     "last3f": "36.9",
+     "comment": "後方から追い込んで2着"
+    },
+    {
+     "finish": "3",
+     "number": 7,
+     "name": "ゴールドシューター",
+     "popularity": 2,
+     "jockey": "坂井瑠星",
+     "passing": "2-2-2-2",
+     "last3f": "37.7",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 1,
+     "name": "オメガマサヤ",
+     "popularity": 3,
+     "jockey": "岩田望来",
+     "passing": "5-4-4-5",
+     "last3f": "37.8",
+     "comment": "好位から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 5,
+     "name": "イグニアスロック",
+     "popularity": 6,
+     "jockey": "田山",
+     "passing": "3-5-5-6",
+     "last3f": "38.3",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 9,
+     "name": "シニスターカイザー",
+     "popularity": 4,
+     "jockey": "松山弘平",
+     "passing": "4-3-3-3",
+     "last3f": "38.6",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "7",
+     "number": 2,
+     "name": "ジュンヴァグネル",
+     "popularity": 1,
+     "jockey": "Ｃデムーロ",
+     "passing": "7-6-8-9",
+     "last3f": "38.5",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "8",
+     "number": 8,
+     "name": "ベイビープレミア",
+     "popularity": 9,
+     "jockey": "吉村誠之助",
+     "passing": "8-8-6-7",
+     "last3f": "39.8",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "9",
+     "number": 6,
+     "name": "アワジシマ",
+     "popularity": 8,
+     "jockey": "飛田愛",
+     "passing": "6-7-7-8",
+     "last3f": "40.4",
+     "comment": "中団から後退し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 4,
+   "raceName": "サラ系2歳未勝利",
+   "surface": "芝",
+   "distance": 1800,
+   "courseTrait": "阪神芝1800は外回りで直線が長く、末脚勝負になりやすい。スローなら前の組も残る",
+   "raceFlow": "ペースはスロー（テン3F 36.3／上がり3F 33.8）。逃げた6番は5着に粘り、中団から抜け出した3番人気エフティヒアがクビ差で差し切る差し決着。1番人気フィネスブレードは2着",
+   "winnerStyle": "差し型（通過3-5番手、中団から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 1,
+     "name": "エフティヒア",
+     "popularity": 3,
+     "jockey": "岩田望来",
+     "passing": "3-5",
+     "last3f": "33.5",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 2,
+     "name": "フィネスブレード",
+     "popularity": 1,
+     "jockey": "西村淳也",
+     "passing": "4-3",
+     "last3f": "33.6",
+     "comment": "先行して粘ったがクビ差2着"
+    },
+    {
+     "finish": "3",
+     "number": 4,
+     "name": "クリノアペイロン",
+     "popularity": 6,
+     "jockey": "川須栄彦",
+     "passing": "5-6",
+     "last3f": "33.7",
+     "comment": "中団から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 8,
+     "name": "レガリアフォリア",
+     "popularity": 5,
+     "jockey": "坂井瑠星",
+     "passing": "2-2",
+     "last3f": "34.1",
+     "comment": "先行して粘り4着"
+    },
+    {
+     "finish": "5",
+     "number": 6,
+     "name": "ディアサンライズ",
+     "popularity": 4,
+     "jockey": "松若風馬",
+     "passing": "1-1",
+     "last3f": "34.3",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "6",
+     "number": 7,
+     "name": "マイネルブラントン",
+     "popularity": 8,
+     "jockey": "国分優作",
+     "passing": "8-7",
+     "last3f": "34.1",
+     "comment": "後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 5,
+     "name": "ジーティーギャング",
+     "popularity": 2,
+     "jockey": "松山弘平",
+     "passing": "6-4",
+     "last3f": "34.7",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "8",
+     "number": 3,
+     "name": "サイモンジェセル",
+     "popularity": 7,
+     "jockey": "柴田裕一郎",
+     "passing": "7-8",
+     "last3f": "34.5",
+     "comment": "後方から伸びず最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 5,
+   "raceName": "サラ系2歳新馬（メイクデビュー阪神）",
+   "surface": "芝",
+   "distance": 2000,
+   "courseTrait": "阪神芝2000は内回りでコーナーが多く、直線も短め。先行・好位が有利で、後方からの追い込みは届きにくい",
+   "raceFlow": "ペースはスロー（テン3F 37.6／上がり3F 34.1）。逃げた1番は3着に粘り、好位の2番人気エアヘンドリックスがクビ差で抜け出す先行決着",
+   "winnerStyle": "先行型（通過3-3-3-4番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 4,
+     "name": "エアヘンドリックス",
+     "popularity": 2,
+     "jockey": "Ｃデムーロ",
+     "passing": "3-3-3-4",
+     "last3f": "33.9",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 3,
+     "name": "ヴェレアモー",
+     "popularity": 4,
+     "jockey": "岩田望来",
+     "passing": "4-4-4-3",
+     "last3f": "33.9",
+     "comment": "好位から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 1,
+     "name": "ダノンフィガロ",
+     "popularity": 5,
+     "jockey": "坂井瑠星",
+     "passing": "1-1-1-1",
+     "last3f": "34.2",
+     "comment": "逃げて粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 6,
+     "name": "レポゼ",
+     "popularity": 3,
+     "jockey": "松山弘平",
+     "passing": "7-7-6-6",
+     "last3f": "33.8",
+     "comment": "後方から最速の上がりで追い上げ4着"
+    },
+    {
+     "finish": "5",
+     "number": 5,
+     "name": "ドラゴンファントム",
+     "popularity": 1,
+     "jockey": "マーカンド",
+     "passing": "5-6-5-5",
+     "last3f": "34.2",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "6",
+     "number": 8,
+     "name": "カレンチェイル",
+     "popularity": 8,
+     "jockey": "飛田愛",
+     "passing": "6-5-7-7",
+     "last3f": "34.1",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "7",
+     "number": 2,
+     "name": "バーニングソネット",
+     "popularity": 7,
+     "jockey": "松若風馬",
+     "passing": "2-2-2-2",
+     "last3f": "34.8",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "8",
+     "number": 7,
+     "name": "ディーエスエトゥ",
+     "popularity": 6,
+     "jockey": "田山",
+     "passing": "8-8-8-8",
+     "last3f": "34.3",
+     "comment": "終始最後方で最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 6,
+   "raceName": "サラ系2歳新馬（メイクデビュー阪神）",
+   "surface": "ダート",
+   "distance": 1200,
+   "courseTrait": "ダート短距離は先行有利が基本。阪神ダ1200はスタートから1コーナーまでが短く、流れに乗れた先行組が強い",
+   "raceFlow": "ペースはミドル（テン3F 37.0／上がり3F 36.8）。逃げた1番人気モズノブリンが1.3/4馬身差で押し切る逃げ切り勝ち",
+   "winnerStyle": "先行型（通過1-1番手、終始先頭の逃げ切り）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 6,
+     "name": "モズノブリン",
+     "popularity": 1,
+     "jockey": "西村淳也",
+     "passing": "1-1",
+     "last3f": "36.8",
+     "comment": "逃げ切り勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 2,
+     "name": "ニホンピロブルース",
+     "popularity": 6,
+     "jockey": "川須栄彦",
+     "passing": "4-3",
+     "last3f": "36.8",
+     "comment": "好位から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 7,
+     "name": "ミネルヴァ",
+     "popularity": 3,
+     "jockey": "幸英明",
+     "passing": "2-2",
+     "last3f": "37.3",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 1,
+     "name": "ホーショプレート",
+     "popularity": 2,
+     "jockey": "池添謙一",
+     "passing": "7-7",
+     "last3f": "37.2",
+     "comment": "後方から追い上げ4着"
+    },
+    {
+     "finish": "5",
+     "number": 3,
+     "name": "ガリー",
+     "popularity": 7,
+     "jockey": "国分優作",
+     "passing": "5-6",
+     "last3f": "37.8",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 5,
+     "name": "エイシンヌケコージ",
+     "popularity": 8,
+     "jockey": "柴田裕一郎",
+     "passing": "8-8",
+     "last3f": "37.9",
+     "comment": "後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 8,
+     "name": "モグモグモグ",
+     "popularity": 4,
+     "jockey": "松若風馬",
+     "passing": "6-5",
+     "last3f": "38.6",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "8",
+     "number": 4,
+     "name": "ワンライトガール",
+     "popularity": 5,
+     "jockey": "田山",
+     "passing": "9-9",
+     "last3f": "38.2",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "9",
+     "number": 9,
+     "name": "タガノビハール",
+     "popularity": 9,
+     "jockey": "角田和也",
+     "passing": "3-4",
+     "last3f": "40.6",
+     "comment": "先行したが直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 7,
+   "raceName": "サラ系3歳以上",
+   "surface": "ダート",
+   "distance": 1800,
+   "courseTrait": "ダート中距離は先行有利が基本。阪神ダ1800は1コーナーまでの距離が長く、ペースが落ち着けば好位組が残りやすい",
+   "raceFlow": "ペースはミドル（テン3F 37.8／上がり3F 37.1）。逃げた9番は最下位に沈み、後方から進出した3番人気ビズロードがクビ差で差し切る追い込み決着。10番レーンアジリティは最後の直線で心房細動のため競走中止",
+   "winnerStyle": "追い込み型（通過11-11-11-10番手、後方から直線で差し切った）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 7,
+     "name": "ビズロード",
+     "popularity": 3,
+     "jockey": "菱田裕二",
+     "passing": "11-11-11-10",
+     "last3f": "36.3",
+     "comment": "後方から追い込んで勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 6,
+     "name": "ゲタリア",
+     "popularity": 1,
+     "jockey": "Ｃデムーロ",
+     "passing": "6-6-2-1",
+     "last3f": "37.2",
+     "comment": "好位から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 11,
+     "name": "クラックショット",
+     "popularity": 6,
+     "jockey": "吉村誠之助",
+     "passing": "2-2-4-4",
+     "last3f": "37.1",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 8,
+     "name": "アミラル",
+     "popularity": 7,
+     "jockey": "松若風馬",
+     "passing": "7-8-8-6",
+     "last3f": "37.0",
+     "comment": "中団から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 12,
+     "name": "レッドフレーザー",
+     "popularity": 4,
+     "jockey": "坂井瑠星",
+     "passing": "3-4-5-2",
+     "last3f": "37.5",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 4,
+     "name": "アチーヴァー",
+     "popularity": 2,
+     "jockey": "川田将雅",
+     "passing": "5-5-6-5",
+     "last3f": "37.8",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "7",
+     "number": 3,
+     "name": "マテンロウゼロ",
+     "popularity": 9,
+     "jockey": "和田陽希",
+     "passing": "9-9-7-8",
+     "last3f": "37.6",
+     "comment": "中団から伸びて7着"
+    },
+    {
+     "finish": "8",
+     "number": 5,
+     "name": "レッドホット",
+     "popularity": 10,
+     "jockey": "西村淳也",
+     "passing": "10-10-10-9",
+     "last3f": "38.8",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "9",
+     "number": 1,
+     "name": "ゴールドバローズ",
+     "popularity": 5,
+     "jockey": "岩田康誠",
+     "passing": "4-3-3-7",
+     "last3f": "39.1",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "10",
+     "number": 2,
+     "name": "ピエナオルフェ",
+     "popularity": 12,
+     "jockey": "城戸義政",
+     "passing": "8-7-9-11",
+     "last3f": "40.9",
+     "comment": "中団から後退"
+    },
+    {
+     "finish": "11",
+     "number": 9,
+     "name": "ジャレッド",
+     "popularity": 11,
+     "jockey": "柴田裕一郎",
+     "passing": "1-1-1-3",
+     "last3f": "42.3",
+     "comment": "逃げたが直線で大失速し最下位"
+    },
+    {
+     "finish": "中止",
+     "number": 10,
+     "name": "レーンアジリティ",
+     "popularity": 8,
+     "jockey": "高倉稜",
+     "passing": "12-12-12-12",
+     "last3f": "計測なし",
+     "comment": "最後の直線で心房細動のため競走中止"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 8,
+   "raceName": "さざんか賞",
+   "surface": "芝",
+   "distance": 1200,
+   "courseTrait": "阪神芝1200は内回りで直線が短く、先行・好位が有利。ペースが流れると中団からの差しも届く",
+   "raceFlow": "ペースはミドル（テン3F 34.6／上がり3F 33.8）。逃げた2番は2着に粘り、2番手追走の1番人気ウォータージェードが抜け出す先行決着",
+   "winnerStyle": "先行型（通過2-2番手、2番手追走から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 3,
+     "name": "ウォータージェード",
+     "popularity": 1,
+     "jockey": "松若風馬",
+     "passing": "2-2",
+     "last3f": "33.6",
+     "comment": "2番手追走から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 2,
+     "name": "ミハテヌユメ",
+     "popularity": 4,
+     "jockey": "松山弘平",
+     "passing": "1-1",
+     "last3f": "34.0",
+     "comment": "逃げて粘ったが1.1/4馬身差2着"
+    },
+    {
+     "finish": "3",
+     "number": 1,
+     "name": "ゴールドショーマン",
+     "popularity": 2,
+     "jockey": "岩田望来",
+     "passing": "3-3",
+     "last3f": "33.9",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 7,
+     "name": "ヒメハッカ",
+     "popularity": 3,
+     "jockey": "Ｃデムーロ",
+     "passing": "4-4",
+     "last3f": "34.0",
+     "comment": "好位から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 6,
+     "name": "タケル",
+     "popularity": 5,
+     "jockey": "西村淳也",
+     "passing": "5-5",
+     "last3f": "34.4",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 5,
+     "name": "アンミツ",
+     "popularity": 6,
+     "jockey": "田山",
+     "passing": "6-6",
+     "last3f": "35.6",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "7",
+     "number": 4,
+     "name": "アオイイト",
+     "popularity": 7,
+     "jockey": "飛田愛",
+     "passing": "7-7",
+     "last3f": "36.5",
+     "comment": "終始最後方で最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 9,
+   "raceName": "サラ系3歳以上",
+   "surface": "ダート",
+   "distance": 1200,
+   "courseTrait": "ダート短距離は先行有利が基本。阪神ダ1200はスタートから1コーナーまでが短く、流れに乗れた先行組が強い",
+   "raceFlow": "ペースはミドル（テン3F 35.6／上がり3F 36.3）。逃げた14番人気ヨシノヤッタルデーが2着に粘り、1番人気ビービーシナジーが中団から差し切る差し決着。3連単215,010円の大波乱",
+   "winnerStyle": "差し型（通過10-10番手、中団から直線で差し切った）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 1,
+     "name": "ビービーシナジー",
+     "popularity": 1,
+     "jockey": "武豊",
+     "passing": "10-10",
+     "last3f": "35.4",
+     "comment": "中団から差し切って勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 4,
+     "name": "ヨシノヤッタルデー",
+     "popularity": 14,
+     "jockey": "柴田裕一郎",
+     "passing": "1-1",
+     "last3f": "36.4",
+     "comment": "逃げて粘ったが1/2馬身差2着"
+    },
+    {
+     "finish": "3",
+     "number": 12,
+     "name": "キャッチアシーフ",
+     "popularity": 3,
+     "jockey": "松山弘平",
+     "passing": "7-7",
+     "last3f": "36.1",
+     "comment": "中団から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 11,
+     "name": "ツーネサーン",
+     "popularity": 7,
+     "jockey": "坂井瑠星",
+     "passing": "13-13",
+     "last3f": "35.4",
+     "comment": "後方から追い上げ4着"
+    },
+    {
+     "finish": "5",
+     "number": 14,
+     "name": "カーリキュー",
+     "popularity": 6,
+     "jockey": "岩田望来",
+     "passing": "4-3",
+     "last3f": "36.4",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 6,
+     "name": "レッドスティンガー",
+     "popularity": 2,
+     "jockey": "横山典弘",
+     "passing": "8-9",
+     "last3f": "36.1",
+     "comment": "中団から伸びて6着"
+    },
+    {
+     "finish": "7",
+     "number": 13,
+     "name": "ワイノナオミ",
+     "popularity": 12,
+     "jockey": "松若風馬",
+     "passing": "16-16",
+     "last3f": "35.1",
+     "comment": "終始最後方から最速の上がりで追い上げ7着"
+    },
+    {
+     "finish": "8",
+     "number": 9,
+     "name": "モンテディアーナ",
+     "popularity": 8,
+     "jockey": "田山",
+     "passing": "2-2",
+     "last3f": "36.8",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "9",
+     "number": 2,
+     "name": "ベンダバール",
+     "popularity": 10,
+     "jockey": "西村淳也",
+     "passing": "11-11",
+     "last3f": "35.9",
+     "comment": "後方から追い上げ9着"
+    },
+    {
+     "finish": "10",
+     "number": 3,
+     "name": "セルヴァンス",
+     "popularity": 9,
+     "jockey": "長岡禎仁",
+     "passing": "3-4",
+     "last3f": "36.7",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "11",
+     "number": 5,
+     "name": "レイワサンサン",
+     "popularity": 11,
+     "jockey": "マーカンド",
+     "passing": "5-5",
+     "last3f": "36.8",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "12",
+     "number": 8,
+     "name": "メイショウドライブ",
+     "popularity": 5,
+     "jockey": "幸英明",
+     "passing": "9-8",
+     "last3f": "36.6",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "13",
+     "number": 15,
+     "name": "メモリーグラス",
+     "popularity": 16,
+     "jockey": "岩田康誠",
+     "passing": "14-14",
+     "last3f": "35.9",
+     "comment": "後方から追い上げ13着"
+    },
+    {
+     "finish": "14",
+     "number": 16,
+     "name": "ロードトレゾール",
+     "popularity": 4,
+     "jockey": "吉村誠之助",
+     "passing": "6-6",
+     "last3f": "37.0",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "15",
+     "number": 10,
+     "name": "グラスブランシュ",
+     "popularity": 15,
+     "jockey": "角田和也",
+     "passing": "15-15",
+     "last3f": "35.8",
+     "comment": "後方から追い上げ15着"
+    },
+    {
+     "finish": "16",
+     "number": 7,
+     "name": "レイザリオ",
+     "popularity": 13,
+     "jockey": "菱田裕二",
+     "passing": "12-12",
+     "last3f": "36.5",
+     "comment": "後方から伸びず最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 10,
+   "raceName": "妙見山ステークス",
+   "surface": "ダート",
+   "distance": 1200,
+   "courseTrait": "ダート短距離は先行有利が基本。阪神ダ1200はスタートから1コーナーまでが短く、流れに乗れた先行組が強い",
+   "raceFlow": "ペースはミドル（テン3F 35.2／上がり3F 35.4）。逃げた3番は6着に沈み、2番手追走の2番人気メイショウバルクが3馬身差で抜け出す先行決着",
+   "winnerStyle": "先行型（通過2-2番手、2番手追走から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 6,
+     "name": "メイショウバルク",
+     "popularity": 2,
+     "jockey": "武豊",
+     "passing": "2-2",
+     "last3f": "35.2",
+     "comment": "2番手追走から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 8,
+     "name": "ハリーケーン",
+     "popularity": 5,
+     "jockey": "幸英明",
+     "passing": "5-5",
+     "last3f": "35.5",
+     "comment": "好位から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 9,
+     "name": "ユウトザレン",
+     "popularity": 1,
+     "jockey": "岩田望来",
+     "passing": "10-7",
+     "last3f": "35.0",
+     "comment": "後方から最速の上がりで追い込んで3着"
+    },
+    {
+     "finish": "4",
+     "number": 1,
+     "name": "テーオーグレーザー",
+     "popularity": 3,
+     "jockey": "松山弘平",
+     "passing": "3-3",
+     "last3f": "35.9",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "5",
+     "number": 15,
+     "name": "スペシャルナンバー",
+     "popularity": 7,
+     "jockey": "西村淳也",
+     "passing": "13-12",
+     "last3f": "35.0",
+     "comment": "後方から最速の上がりで追い上げ5着"
+    },
+    {
+     "finish": "6",
+     "number": 3,
+     "name": "タカネノハナコサン",
+     "popularity": 8,
+     "jockey": "菱田裕二",
+     "passing": "1-1",
+     "last3f": "36.4",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "7",
+     "number": 7,
+     "name": "ワークソング",
+     "popularity": 12,
+     "jockey": "マーカンド",
+     "passing": "4-4",
+     "last3f": "36.0",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "8",
+     "number": 13,
+     "name": "ライジン",
+     "popularity": 10,
+     "jockey": "飛田愛",
+     "passing": "8-9",
+     "last3f": "35.5",
+     "comment": "中団から伸びて8着"
+    },
+    {
+     "finish": "9",
+     "number": 10,
+     "name": "ランウインディ",
+     "popularity": 13,
+     "jockey": "田山",
+     "passing": "7-8",
+     "last3f": "36.1",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "10",
+     "number": 12,
+     "name": "ミルテンベルク",
+     "popularity": 6,
+     "jockey": "Ｃデムーロ",
+     "passing": "6-6",
+     "last3f": "36.3",
+     "comment": "好位から伸びて10着"
+    },
+    {
+     "finish": "11",
+     "number": 4,
+     "name": "ナスノカンゲツ",
+     "popularity": 14,
+     "jockey": "角田和也",
+     "passing": "12-11",
+     "last3f": "35.5",
+     "comment": "後方から追い上げ11着"
+    },
+    {
+     "finish": "12",
+     "number": 14,
+     "name": "クロナ",
+     "popularity": 9,
+     "jockey": "長岡禎仁",
+     "passing": "9-10",
+     "last3f": "36.1",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "13",
+     "number": 5,
+     "name": "クアトロジャック",
+     "popularity": 15,
+     "jockey": "吉村誠之助",
+     "passing": "11-13",
+     "last3f": "36.0",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "14",
+     "number": 11,
+     "name": "キタノソワレ",
+     "popularity": 11,
+     "jockey": "松若風馬",
+     "passing": "15-14",
+     "last3f": "36.6",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "15",
+     "number": 2,
+     "name": "ローズカリス",
+     "popularity": 4,
+     "jockey": "岩田康誠",
+     "passing": "14-15",
+     "last3f": "36.8",
+     "comment": "後方から伸びず最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 11,
+   "raceName": "第79回鳴尾記念（GIII）",
+   "surface": "芝",
+   "distance": 1800,
+   "courseTrait": "阪神芝1800は外回りで直線が長く、末脚勝負になりやすい。スローなら前の組も残る",
+   "raceFlow": "ペースはスロー（テン3F 35.0／上がり3F 33.4）。逃げた1番はクビ差2着に粘り、2番手追走の6番人気レディネスが抜け出す先行決着。15番人気ヤマニンブークリエが3着に入り3連単547,600円の大波乱。1番人気ゾロアストロは13着",
+   "winnerStyle": "先行型（通過2-2番手、2番手追走から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 5,
+     "name": "レディネス",
+     "popularity": 6,
+     "jockey": "横山典弘",
+     "passing": "2-2",
+     "last3f": "33.3",
+     "comment": "2番手追走から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 1,
+     "name": "ホウオウビスケッツ",
+     "popularity": 4,
+     "jockey": "岩田康誠",
+     "passing": "1-1",
+     "last3f": "33.4",
+     "comment": "逃げて粘ったがクビ差2着"
+    },
+    {
+     "finish": "3",
+     "number": 10,
+     "name": "ヤマニンブークリエ",
+     "popularity": 15,
+     "jockey": "角田和也",
+     "passing": "8-10",
+     "last3f": "32.9",
+     "comment": "中団から最速の上がりで追い込んで3着"
+    },
+    {
+     "finish": "4",
+     "number": 7,
+     "name": "キープカルム",
+     "popularity": 11,
+     "jockey": "坂井瑠星",
+     "passing": "11-11",
+     "last3f": "32.9",
+     "comment": "後方から最速の上がりで追い上げ4着"
+    },
+    {
+     "finish": "5",
+     "number": 3,
+     "name": "ファーヴェント",
+     "popularity": 7,
+     "jockey": "Ｃデムーロ",
+     "passing": "3-3",
+     "last3f": "33.6",
+     "comment": "先行して粘り5着"
+    },
+    {
+     "finish": "6",
+     "number": 14,
+     "name": "ロードデルレイ",
+     "popularity": 3,
+     "jockey": "マーカンド",
+     "passing": "10-9",
+     "last3f": "33.3",
+     "comment": "中団から伸びて6着"
+    },
+    {
+     "finish": "7",
+     "number": 15,
+     "name": "サトノシャイニング",
+     "popularity": 2,
+     "jockey": "西村淳也",
+     "passing": "9-8",
+     "last3f": "33.3",
+     "comment": "中団から伸びて7着"
+    },
+    {
+     "finish": "8",
+     "number": 11,
+     "name": "ガイアメンテ",
+     "popularity": 8,
+     "jockey": "武豊",
+     "passing": "15-15",
+     "last3f": "33.0",
+     "comment": "後方から最速の上がりで追い上げ8着"
+    },
+    {
+     "finish": "9",
+     "number": 2,
+     "name": "センツブラッド",
+     "popularity": 12,
+     "jockey": "川田将雅",
+     "passing": "6-7",
+     "last3f": "33.6",
+     "comment": "好位から伸びて9着"
+    },
+    {
+     "finish": "10",
+     "number": 9,
+     "name": "デビットバローズ",
+     "popularity": 5,
+     "jockey": "池添謙一",
+     "passing": "5-4",
+     "last3f": "33.9",
+     "comment": "好位から伸びて10着"
+    },
+    {
+     "finish": "11",
+     "number": 17,
+     "name": "ゴンバデカーブース",
+     "popularity": 13,
+     "jockey": "飛田愛",
+     "passing": "14-13",
+     "last3f": "33.4",
+     "comment": "後方から追い上げ11着"
+    },
+    {
+     "finish": "12",
+     "number": 6,
+     "name": "レガーロデルシエロ",
+     "popularity": 9,
+     "jockey": "幸英明",
+     "passing": "16-16",
+     "last3f": "33.1",
+     "comment": "後方から追い上げ12着"
+    },
+    {
+     "finish": "13",
+     "number": 13,
+     "name": "ゾロアストロ",
+     "popularity": 1,
+     "jockey": "岩田望来",
+     "passing": "13-12",
+     "last3f": "33.5",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "14",
+     "number": 18,
+     "name": "サフィラ",
+     "popularity": 14,
+     "jockey": "松山弘平",
+     "passing": "18-18",
+     "last3f": "33.1",
+     "comment": "終始最後方から追い上げ14着"
+    },
+    {
+     "finish": "15",
+     "number": 4,
+     "name": "メイショウハチコウ",
+     "popularity": 10,
+     "jockey": "菱田裕二",
+     "passing": "4-5",
+     "last3f": "34.0",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "16",
+     "number": 8,
+     "name": "ブエナオンダ",
+     "popularity": 16,
+     "jockey": "田山",
+     "passing": "12-14",
+     "last3f": "33.6",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "17",
+     "number": 12,
+     "name": "ロングラン",
+     "popularity": 17,
+     "jockey": "高倉稜",
+     "passing": "17-17",
+     "last3f": "33.4",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "18",
+     "number": 16,
+     "name": "ショウナンマグマ",
+     "popularity": 18,
+     "jockey": "吉村誠之助",
+     "passing": "7-6",
+     "last3f": "35.3",
+     "comment": "好位も直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "阪神競馬場",
+   "raceNumber": 12,
+   "raceName": "サラ系3歳以上",
+   "surface": "芝",
+   "distance": 2000,
+   "courseTrait": "阪神芝2000は内回りでコーナーが多く、直線も短め。先行・好位が有利で、後方からの追い込みは届きにくい",
+   "raceFlow": "ペースはスロー（テン3F 36.6／上がり3F 34.9）。逃げた2番は8着に沈み、中団から進出した5番人気ソングオブザバードが3/4馬身差で差し切る差し決着。3連単352,190円の大波乱",
+   "winnerStyle": "差し型（通過11-11-10-9番手、中団から直線で差し切った）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 6,
+     "name": "ソングオブザバード",
+     "popularity": 5,
+     "jockey": "岩田望来",
+     "passing": "11-11-10-9",
+     "last3f": "34.2",
+     "comment": "中団から差し切って勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 5,
+     "name": "オープンザパンドラ",
+     "popularity": 7,
+     "jockey": "吉村誠之助",
+     "passing": "8-8-6-7",
+     "last3f": "34.5",
+     "comment": "中団から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 12,
+     "name": "ルクスキャンディ",
+     "popularity": 10,
+     "jockey": "田山",
+     "passing": "9-9-12-11",
+     "last3f": "34.3",
+     "comment": "中団から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 8,
+     "name": "コスモフィレンツェ",
+     "popularity": 4,
+     "jockey": "マーカンド",
+     "passing": "2-2-4-4",
+     "last3f": "35.0",
+     "comment": "先行して粘り4着"
+    },
+    {
+     "finish": "5",
+     "number": 9,
+     "name": "マイリトルヒーロー",
+     "popularity": 1,
+     "jockey": "幸英明",
+     "passing": "7-7-8-6",
+     "last3f": "35.1",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 3,
+     "name": "レイワノキセキ",
+     "popularity": 8,
+     "jockey": "高倉稜",
+     "passing": "10-12-10-10",
+     "last3f": "34.8",
+     "comment": "後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 1,
+     "name": "マカナアネラ",
+     "popularity": 6,
+     "jockey": "角田和也",
+     "passing": "4-3-3-3",
+     "last3f": "35.3",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "8",
+     "number": 2,
+     "name": "ティタノマキア",
+     "popularity": 3,
+     "jockey": "Ｃデムーロ",
+     "passing": "1-1-1-1",
+     "last3f": "35.7",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "9",
+     "number": 7,
+     "name": "ピカキウイ",
+     "popularity": 2,
+     "jockey": "西村淳也",
+     "passing": "6-6-7-8",
+     "last3f": "35.4",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "10",
+     "number": 10,
+     "name": "サイモンノーブル",
+     "popularity": 13,
+     "jockey": "柴田裕一郎",
+     "passing": "12-10-2-2",
+     "last3f": "35.9",
+     "comment": "後方から追い上げ10着"
+    },
+    {
+     "finish": "11",
+     "number": 4,
+     "name": "アージュドール",
+     "popularity": 12,
+     "jockey": "菱田裕二",
+     "passing": "5-5-11-12",
+     "last3f": "35.1",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "12",
+     "number": 13,
+     "name": "ウインキングリー",
+     "popularity": 11,
+     "jockey": "松若風馬",
+     "passing": "13-13-13-13",
+     "last3f": "35.0",
+     "comment": "後方から追い上げ12着"
+    },
+    {
+     "finish": "13",
+     "number": 14,
+     "name": "ゴールデンテティス",
+     "popularity": 9,
+     "jockey": "加藤祥太",
+     "passing": "3-4-5-5",
+     "last3f": "36.3",
+     "comment": "先行したが直線で大失速"
+    },
+    {
+     "finish": "14",
+     "number": 11,
+     "name": "ウィスピア",
+     "popularity": 14,
+     "jockey": "和田陽希",
+     "passing": "14-14-14-14",
+     "last3f": "35.4",
+     "comment": "終始最後方で最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 1,
+   "raceName": "サラ系2歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "courseTrait": "ダート短距離は先行有利が基本。中京ダ1400はスタートから1コーナーまでが短く、流れに乗れた先行組が強い",
+   "raceFlow": "ペースはハイ（テン3F 34.7／上がり3F 38.5）。逃げた2番人気パルフェクシオンが1.1/2馬身差で押し切る逃げ切り勝ち",
+   "winnerStyle": "先行型（通過1-1番手、終始先頭の逃げ切り）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 6,
+     "name": "パルフェクシオン",
+     "popularity": 2,
+     "jockey": "小崎綾也",
+     "passing": "1-1",
+     "last3f": "38.5",
+     "comment": "逃げ切り勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 12,
+     "name": "バトルディーバ",
+     "popularity": 8,
+     "jockey": "河原田菜々",
+     "passing": "5-5",
+     "last3f": "38.4",
+     "comment": "中団から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 11,
+     "name": "ライヴバーボン",
+     "popularity": 1,
+     "jockey": "小林美駒",
+     "passing": "4-4",
+     "last3f": "38.7",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 2,
+     "name": "ジューンエアロ",
+     "popularity": 5,
+     "jockey": "富田暁",
+     "passing": "8-8",
+     "last3f": "38.3",
+     "comment": "中団から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 15,
+     "name": "シャローフォレスト",
+     "popularity": 3,
+     "jockey": "斎藤新",
+     "passing": "9-7",
+     "last3f": "38.4",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 14,
+     "name": "プレシャスローズ",
+     "popularity": 14,
+     "jockey": "石田拓郎",
+     "passing": "14-13",
+     "last3f": "37.3",
+     "comment": "後方から最速の上がりで追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 7,
+     "name": "スカイランデヴー",
+     "popularity": 4,
+     "jockey": "原優介",
+     "passing": "2-2",
+     "last3f": "39.1",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "8",
+     "number": 13,
+     "name": "マヒナリヴァー",
+     "popularity": 12,
+     "jockey": "荻野琢真",
+     "passing": "12-11",
+     "last3f": "38.2",
+     "comment": "後方から追い上げ8着"
+    },
+    {
+     "finish": "9",
+     "number": 4,
+     "name": "イヴリーン",
+     "popularity": 7,
+     "jockey": "佐々木大輔",
+     "passing": "3-3",
+     "last3f": "39.8",
+     "comment": "先行したが直線で大失速"
+    },
+    {
+     "finish": "10",
+     "number": 9,
+     "name": "ヘスティア",
+     "popularity": 9,
+     "jockey": "鮫島克駿",
+     "passing": "11-12",
+     "last3f": "38.9",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "11",
+     "number": 3,
+     "name": "テーオーローズ",
+     "popularity": 10,
+     "jockey": "田口貫太",
+     "passing": "15-15",
+     "last3f": "38.7",
+     "comment": "終始後方"
+    },
+    {
+     "finish": "12",
+     "number": 5,
+     "name": "トモジャハナ",
+     "popularity": 15,
+     "jockey": "古川吉洋",
+     "passing": "13-14",
+     "last3f": "39.1",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "13",
+     "number": 1,
+     "name": "クリコキアナ",
+     "popularity": 6,
+     "jockey": "森田誠也",
+     "passing": "10-10",
+     "last3f": "40.1",
+     "comment": "中団から後退"
+    },
+    {
+     "finish": "14",
+     "number": 10,
+     "name": "スターペスアサミ",
+     "popularity": 11,
+     "jockey": "太宰啓介",
+     "passing": "6-6",
+     "last3f": "40.7",
+     "comment": "好位も直線で大失速"
+    },
+    {
+     "finish": "15",
+     "number": 8,
+     "name": "ホワイトパンサー",
+     "popularity": 13,
+     "jockey": "今村聖奈",
+     "passing": "7-9",
+     "last3f": "42.8",
+     "comment": "中団から直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 2,
+   "raceName": "サラ系3歳以上",
+   "surface": "ダート",
+   "distance": 1800,
+   "courseTrait": "ダート中距離は先行有利が基本。中京ダ1800はコーナーがきつく、ペースが落ち着けば好位組が残りやすい",
+   "raceFlow": "ペースはミドル（テン3F 37.6／上がり3F 37.3）。逃げた4番人気フランキーバローズがアタマ差で押し切る逃げ切り勝ち",
+   "winnerStyle": "先行型（通過1-1-1-1番手、終始先頭の逃げ切り）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 2,
+     "name": "フランキーバローズ",
+     "popularity": 4,
+     "jockey": "小沢大仁",
+     "passing": "1-1-1-1",
+     "last3f": "37.3",
+     "comment": "逃げ切り勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 13,
+     "name": "ケイアイアマゾン",
+     "popularity": 1,
+     "jockey": "藤懸貴志",
+     "passing": "12-12-12-9",
+     "last3f": "36.1",
+     "comment": "後方から最速の上がりで追い込んで2着"
+    },
+    {
+     "finish": "3",
+     "number": 6,
+     "name": "エコロストーム",
+     "popularity": 6,
+     "jockey": "鮫島克駿",
+     "passing": "10-10-10-12",
+     "last3f": "37.4",
+     "comment": "中団から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 14,
+     "name": "ラテライト",
+     "popularity": 8,
+     "jockey": "佐々木大輔",
+     "passing": "8-9-11-13",
+     "last3f": "37.4",
+     "comment": "中団から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 3,
+     "name": "タリスマン",
+     "popularity": 11,
+     "jockey": "伊藤工真",
+     "passing": "9-8-7-7",
+     "last3f": "38.0",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 7,
+     "name": "ジャスフォール",
+     "popularity": 12,
+     "jockey": "小崎綾也",
+     "passing": "3-3-3-3",
+     "last3f": "38.5",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "7",
+     "number": 12,
+     "name": "タガノランパート",
+     "popularity": 2,
+     "jockey": "田口貫太",
+     "passing": "6-7-8-8",
+     "last3f": "38.3",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "8",
+     "number": 1,
+     "name": "ベストブラザーズ",
+     "popularity": 5,
+     "jockey": "石田拓郎",
+     "passing": "4-4-4-4",
+     "last3f": "38.9",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "9",
+     "number": 8,
+     "name": "ガムラスタン",
+     "popularity": 7,
+     "jockey": "斎藤新",
+     "passing": "7-6-5-5",
+     "last3f": "39.0",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "10",
+     "number": 10,
+     "name": "ウインドワンピース",
+     "popularity": 14,
+     "jockey": "秋山稔樹",
+     "passing": "11-11-9-11",
+     "last3f": "38.8",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "11",
+     "number": 5,
+     "name": "パーシャングレー",
+     "popularity": 10,
+     "jockey": "北村友一",
+     "passing": "13-13-14-14",
+     "last3f": "38.9",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "12",
+     "number": 9,
+     "name": "ケンフィールド",
+     "popularity": 13,
+     "jockey": "古川吉洋",
+     "passing": "14-14-13-10",
+     "last3f": "39.2",
+     "comment": "後方から追い上げ12着"
+    },
+    {
+     "finish": "13",
+     "number": 4,
+     "name": "ソングコレクター",
+     "popularity": 9,
+     "jockey": "富田暁",
+     "passing": "2-2-2-2",
+     "last3f": "40.7",
+     "comment": "先行したが直線で大失速"
+    },
+    {
+     "finish": "14",
+     "number": 11,
+     "name": "サイモンセレーノ",
+     "popularity": 3,
+     "jockey": "Ｍデムーロ",
+     "passing": "5-5-6-6",
+     "last3f": "44.9",
+     "comment": "中団から直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 3,
+   "raceName": "サラ系3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1400,
+   "courseTrait": "ダート短距離は先行有利が基本。中京ダ1400はスタートから1コーナーまでが短く、流れに乗れた先行組が強い",
+   "raceFlow": "ペースはハイ（テン3F 34.1／上がり3F 38.1）。逃げた15番は7着に沈み、好位の8番人気セルジュバローズがハナ差で抜け出す先行決着。3連単106,390円の大波乱",
+   "winnerStyle": "先行型（通過5-5番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 7,
+     "name": "セルジュバローズ",
+     "popularity": 8,
+     "jockey": "小沢大仁",
+     "passing": "5-5",
+     "last3f": "37.1",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 12,
+     "name": "カフジクロミエ",
+     "popularity": 5,
+     "jockey": "古川吉洋",
+     "passing": "4-4",
+     "last3f": "37.4",
+     "comment": "先行して粘ったがハナ差2着"
+    },
+    {
+     "finish": "3",
+     "number": 10,
+     "name": "インディゴ",
+     "popularity": 4,
+     "jockey": "高杉吏麒",
+     "passing": "13-13",
+     "last3f": "36.3",
+     "comment": "後方から最速の上がりで追い込んで3着"
+    },
+    {
+     "finish": "4",
+     "number": 11,
+     "name": "トワイライトビュー",
+     "popularity": 1,
+     "jockey": "原優介",
+     "passing": "9-9",
+     "last3f": "37.1",
+     "comment": "中団から伸びて4着"
+    },
+    {
+     "finish": "5",
+     "number": 6,
+     "name": "マテンロウミラクル",
+     "popularity": 6,
+     "jockey": "富田暁",
+     "passing": "15-14",
+     "last3f": "36.6",
+     "comment": "後方から追い上げ5着"
+    },
+    {
+     "finish": "6",
+     "number": 5,
+     "name": "デュアルロール",
+     "popularity": 7,
+     "jockey": "中井裕二",
+     "passing": "8-7",
+     "last3f": "37.8",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "7",
+     "number": 15,
+     "name": "アルスマグナ",
+     "popularity": 15,
+     "jockey": "吉田隼人",
+     "passing": "1-2",
+     "last3f": "39.1",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "8",
+     "number": 1,
+     "name": "ザングウィル",
+     "popularity": 2,
+     "jockey": "斎藤新",
+     "passing": "7-6",
+     "last3f": "38.1",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "9",
+     "number": 9,
+     "name": "ガイストライヒ",
+     "popularity": 10,
+     "jockey": "北村友一",
+     "passing": "3-3",
+     "last3f": "38.6",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "10",
+     "number": 14,
+     "name": "メイショウサトノヒ",
+     "popularity": 9,
+     "jockey": "河原田菜々",
+     "passing": "11-11",
+     "last3f": "37.7",
+     "comment": "後方から追い上げ10着"
+    },
+    {
+     "finish": "11",
+     "number": 3,
+     "name": "ホウオウブライツ",
+     "popularity": 13,
+     "jockey": "石川裕紀人",
+     "passing": "10-10",
+     "last3f": "37.8",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "12",
+     "number": 8,
+     "name": "タイキプレジール",
+     "popularity": 11,
+     "jockey": "小林美駒",
+     "passing": "16-16",
+     "last3f": "36.9",
+     "comment": "終始最後方から追い上げ12着"
+    },
+    {
+     "finish": "13",
+     "number": 4,
+     "name": "クラウンアールシー",
+     "popularity": 16,
+     "jockey": "石神深道",
+     "passing": "12-12",
+     "last3f": "37.8",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "14",
+     "number": 2,
+     "name": "メティエダール",
+     "popularity": 3,
+     "jockey": "小崎綾也",
+     "passing": "2-1",
+     "last3f": "39.8",
+     "comment": "先行したが直線で大失速"
+    },
+    {
+     "finish": "15",
+     "number": 13,
+     "name": "シュネーグロッケン",
+     "popularity": 12,
+     "jockey": "亀田温心",
+     "passing": "14-15",
+     "last3f": "37.8",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "16",
+     "number": 16,
+     "name": "ホールドミーワンス",
+     "popularity": 14,
+     "jockey": "国分恭介",
+     "passing": "6-8",
+     "last3f": "40.0",
+     "comment": "好位も直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 4,
+   "raceName": "サラ系2歳未勝利",
+   "surface": "芝",
+   "distance": 1600,
+   "courseTrait": "中京芝1600は直線が長く末脚勝負になりやすい。スローなら前の組も残る",
+   "raceFlow": "ペースはミドル（テン3F 35.5／上がり3F 35.2）。逃げた4番は7着に沈み、好位の5番人気ホウキフジがアタマ差で抜け出す先行決着。1番人気ラガッタレアーレは8着に沈み3連単408,830円の大波乱",
+   "winnerStyle": "先行型（通過3-4-3番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 1,
+     "name": "ホウキフジ",
+     "popularity": 5,
+     "jockey": "原優介",
+     "passing": "3-4-3",
+     "last3f": "34.9",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 10,
+     "name": "サウンドミュー",
+     "popularity": 9,
+     "jockey": "小林美駒",
+     "passing": "11-11-11",
+     "last3f": "34.2",
+     "comment": "後方から最速の上がりで追い込んで2着"
+    },
+    {
+     "finish": "3",
+     "number": 11,
+     "name": "ジャンゴッド",
+     "popularity": 4,
+     "jockey": "鮫島克駿",
+     "passing": "2-2-2",
+     "last3f": "35.1",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 9,
+     "name": "ナイトインチュニス",
+     "popularity": 3,
+     "jockey": "富田暁",
+     "passing": "8-9-9",
+     "last3f": "34.7",
+     "comment": "後方から追い上げ4着"
+    },
+    {
+     "finish": "5",
+     "number": 5,
+     "name": "ロインクロス",
+     "popularity": 2,
+     "jockey": "吉田隼人",
+     "passing": "7-8-8",
+     "last3f": "35.0",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 6,
+     "name": "ハクアイソー",
+     "popularity": 10,
+     "jockey": "Ｍデムーロ",
+     "passing": "12-12-12",
+     "last3f": "34.5",
+     "comment": "終始最後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 4,
+     "name": "ジーティーイレブン",
+     "popularity": 8,
+     "jockey": "小沢大仁",
+     "passing": "1-1-1",
+     "last3f": "35.9",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "8",
+     "number": 12,
+     "name": "ラガッタレアーレ",
+     "popularity": 1,
+     "jockey": "北村友一",
+     "passing": "6-3-4",
+     "last3f": "35.8",
+     "comment": "好位から伸びて8着"
+    },
+    {
+     "finish": "9",
+     "number": 7,
+     "name": "トレビスドンナ",
+     "popularity": 6,
+     "jockey": "今村聖奈",
+     "passing": "4-5-5",
+     "last3f": "35.7",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "10",
+     "number": 8,
+     "name": "ポネンテ",
+     "popularity": 7,
+     "jockey": "佐々木大輔",
+     "passing": "5-6-6",
+     "last3f": "35.7",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "11",
+     "number": 2,
+     "name": "コルシカ",
+     "popularity": 11,
+     "jockey": "河原田菜々",
+     "passing": "10-10-10",
+     "last3f": "35.5",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "12",
+     "number": 3,
+     "name": "エクセルブリーズ",
+     "popularity": 12,
+     "jockey": "永島まなみ",
+     "passing": "9-7-7",
+     "last3f": "35.8",
+     "comment": "中団から伸びず最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 5,
+   "raceName": "サラ系2歳未勝利",
+   "surface": "芝",
+   "distance": 2000,
+   "courseTrait": "中京芝2000は直線が長く、末脚勝負になりやすい。スローなら前の組も残る",
+   "raceFlow": "ペースはスロー（テン3F 35.8／上がり3F 35.1）。逃げた3番は最下位に沈み、中団の1番人気サトノセブンスが1.1/4馬身差で差し切る差し決着",
+   "winnerStyle": "差し型（通過8-8-8-8番手、中団から直線で差し切った）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 15,
+     "name": "サトノセブンス",
+     "popularity": 1,
+     "jockey": "田口貫太",
+     "passing": "8-8-8-8",
+     "last3f": "34.3",
+     "comment": "中団から差し切って勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 7,
+     "name": "プリームスリール",
+     "popularity": 2,
+     "jockey": "斎藤新",
+     "passing": "7-7-7-7",
+     "last3f": "34.6",
+     "comment": "中団から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 1,
+     "name": "スロノス",
+     "popularity": 4,
+     "jockey": "原優介",
+     "passing": "5-5-4-4",
+     "last3f": "35.3",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 8,
+     "name": "アモロロプーロ",
+     "popularity": 5,
+     "jockey": "永島まなみ",
+     "passing": "15-15-15-13",
+     "last3f": "34.7",
+     "comment": "後方から追い上げ4着"
+    },
+    {
+     "finish": "5",
+     "number": 5,
+     "name": "シャーロットタウン",
+     "popularity": 7,
+     "jockey": "北村友一",
+     "passing": "3-3-3-3",
+     "last3f": "35.6",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 6,
+     "name": "フェリシタル",
+     "popularity": 8,
+     "jockey": "今村聖奈",
+     "passing": "4-4-5-6",
+     "last3f": "35.3",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "7",
+     "number": 16,
+     "name": "リリーギャラクシー",
+     "popularity": 15,
+     "jockey": "小沢大仁",
+     "passing": "13-13-14-15",
+     "last3f": "34.7",
+     "comment": "後方から追い上げ7着"
+    },
+    {
+     "finish": "8",
+     "number": 13,
+     "name": "コウサイリクリ",
+     "popularity": 9,
+     "jockey": "石神深道",
+     "passing": "6-6-6-5",
+     "last3f": "35.4",
+     "comment": "好位から伸びて8着"
+    },
+    {
+     "finish": "9",
+     "number": 2,
+     "name": "ブラッグス",
+     "popularity": 3,
+     "jockey": "富田暁",
+     "passing": "2-2-2-2",
+     "last3f": "36.0",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "10",
+     "number": 17,
+     "name": "エコロリンド",
+     "popularity": 6,
+     "jockey": "吉田隼人",
+     "passing": "14-14-10-9",
+     "last3f": "35.4",
+     "comment": "後方から追い上げ10着"
+    },
+    {
+     "finish": "11",
+     "number": 12,
+     "name": "ボワノワール",
+     "popularity": 14,
+     "jockey": "Ｍデムーロ",
+     "passing": "17-17-17-17",
+     "last3f": "34.6",
+     "comment": "後方から追い上げ11着"
+    },
+    {
+     "finish": "12",
+     "number": 14,
+     "name": "ジョン",
+     "popularity": 17,
+     "jockey": "小崎綾也",
+     "passing": "10-10-11-11",
+     "last3f": "35.3",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "13",
+     "number": 10,
+     "name": "コスモフラムオット",
+     "popularity": 10,
+     "jockey": "丸山元気",
+     "passing": "16-16-16-16",
+     "last3f": "35.1",
+     "comment": "後方から追い上げ13着"
+    },
+    {
+     "finish": "14",
+     "number": 18,
+     "name": "ジーエゴイスト",
+     "popularity": 11,
+     "jockey": "佐々木大輔",
+     "passing": "12-12-12-12",
+     "last3f": "35.5",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "15",
+     "number": 11,
+     "name": "エッセンシャルサン",
+     "popularity": 12,
+     "jockey": "鮫島良太",
+     "passing": "11-12-13-14",
+     "last3f": "35.5",
+     "comment": "中団から後退"
+    },
+    {
+     "finish": "16",
+     "number": 9,
+     "name": "フロックコート",
+     "popularity": 18,
+     "jockey": "古川吉洋",
+     "passing": "9-9-10-10",
+     "last3f": "35.9",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "17",
+     "number": 4,
+     "name": "ハワイミソロジー",
+     "popularity": 13,
+     "jockey": "小林美駒",
+     "passing": "18-18-18-18",
+     "last3f": "35.4",
+     "comment": "終始最後方"
+    },
+    {
+     "finish": "18",
+     "number": 3,
+     "name": "ミラクルケリー",
+     "popularity": 16,
+     "jockey": "鮫島克駿",
+     "passing": "1-1-1-1",
+     "last3f": "38.7",
+     "comment": "逃げたが直線で大失速し最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 6,
+   "raceName": "サラ系3歳以上",
+   "surface": "ダート",
+   "distance": 1900,
+   "courseTrait": "ダート中距離は先行有利が基本。中京ダ1900はコーナーがきつく、ペースが落ち着けば好位組が残りやすい",
+   "raceFlow": "ペースはミドル（テン3F 37.0／上がり3F 38.3）。逃げた3番は8着に沈み、好位の1番人気エコロスパーダが3.1/2馬身差で抜け出す先行決着",
+   "winnerStyle": "先行型（通過5-5-4-3番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 2,
+     "name": "エコロスパーダ",
+     "popularity": 1,
+     "jockey": "荻野琢真",
+     "passing": "5-5-4-3",
+     "last3f": "38.1",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 10,
+     "name": "ブルーメサンライズ",
+     "popularity": 2,
+     "jockey": "小林美駒",
+     "passing": "3-3-3-4",
+     "last3f": "38.7",
+     "comment": "先行して粘り2着"
+    },
+    {
+     "finish": "3",
+     "number": 14,
+     "name": "スナークシャラク",
+     "popularity": 3,
+     "jockey": "小沢大仁",
+     "passing": "7-7-5-6",
+     "last3f": "38.8",
+     "comment": "中団から伸びて3着"
+    },
+    {
+     "finish": "4",
+     "number": 11,
+     "name": "ゴールデンダガー",
+     "popularity": 9,
+     "jockey": "小崎綾也",
+     "passing": "4-4-7-5",
+     "last3f": "38.9",
+     "comment": "先行して粘り4着"
+    },
+    {
+     "finish": "5",
+     "number": 12,
+     "name": "カシノスパーク",
+     "popularity": 11,
+     "jockey": "石神深道",
+     "passing": "9-10-10-9",
+     "last3f": "38.7",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 4,
+     "name": "ソナタン",
+     "popularity": 12,
+     "jockey": "河原田菜々",
+     "passing": "2-2-2-1",
+     "last3f": "39.6",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "7",
+     "number": 13,
+     "name": "ステイアンビシャス",
+     "popularity": 4,
+     "jockey": "佐々木大輔",
+     "passing": "12-12-13-11",
+     "last3f": "38.4",
+     "comment": "後方から追い上げ7着"
+    },
+    {
+     "finish": "8",
+     "number": 3,
+     "name": "フォーオール",
+     "popularity": 6,
+     "jockey": "松本大輝",
+     "passing": "1-1-1-2",
+     "last3f": "39.9",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "9",
+     "number": 7,
+     "name": "オウケンサクラコ",
+     "popularity": 13,
+     "jockey": "丸田恭介",
+     "passing": "14-14-14-14",
+     "last3f": "38.2",
+     "comment": "終始最後方から最速の上がりで追い上げ9着"
+    },
+    {
+     "finish": "10",
+     "number": 6,
+     "name": "ヴァルカンテソーロ",
+     "popularity": 8,
+     "jockey": "吉田隼人",
+     "passing": "8-9-9-10",
+     "last3f": "39.1",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "11",
+     "number": 9,
+     "name": "テイエムスターラン",
+     "popularity": 5,
+     "jockey": "西塚洸二",
+     "passing": "10-8-6-7",
+     "last3f": "39.7",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "12",
+     "number": 1,
+     "name": "ウォーターエルピス",
+     "popularity": 14,
+     "jockey": "中井裕二",
+     "passing": "6-6-8-8",
+     "last3f": "39.6",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "13",
+     "number": 8,
+     "name": "ハイドパーク",
+     "popularity": 7,
+     "jockey": "国分恭介",
+     "passing": "13-13-11-12",
+     "last3f": "39.5",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "14",
+     "number": 5,
+     "name": "サヴマ",
+     "popularity": 10,
+     "jockey": "石田拓郎",
+     "passing": "11-11-12-13",
+     "last3f": "41.5",
+     "comment": "後方から伸びず最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 7,
+   "raceName": "サラ系3歳以上",
+   "surface": "ダート",
+   "distance": 1200,
+   "courseTrait": "ダート短距離は先行有利が基本。中京ダ1200はスタートから1コーナーまでが短く、流れに乗れた先行組が強い",
+   "raceFlow": "ペースはミドル（テン3F 35.6／上がり3F 36.7）。逃げた2番人気スリーコーズがアタマ差で押し切る逃げ切り勝ち。10着は12番と13番の同着。1番人気ゼンノフォトンは12着",
+   "winnerStyle": "先行型（通過1-1番手、終始先頭の逃げ切り）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 6,
+     "name": "スリーコーズ",
+     "popularity": 2,
+     "jockey": "石神深道",
+     "passing": "1-1",
+     "last3f": "36.7",
+     "comment": "逃げ切り勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 9,
+     "name": "クリスタルタワー",
+     "popularity": 6,
+     "jockey": "今村聖奈",
+     "passing": "2-2",
+     "last3f": "36.6",
+     "comment": "2番手追走も直線で及ばず2着"
+    },
+    {
+     "finish": "3",
+     "number": 5,
+     "name": "タイガーロード",
+     "popularity": 4,
+     "jockey": "田口貫太",
+     "passing": "9-9",
+     "last3f": "36.2",
+     "comment": "中団から最速の上がりで追い込んで3着"
+    },
+    {
+     "finish": "4",
+     "number": 11,
+     "name": "マイネルブリオン",
+     "popularity": 11,
+     "jockey": "西塚洸二",
+     "passing": "10-10",
+     "last3f": "36.5",
+     "comment": "後方から追い上げ4着"
+    },
+    {
+     "finish": "5",
+     "number": 2,
+     "name": "ワンウェイトゥヘル",
+     "popularity": 10,
+     "jockey": "佐々木大輔",
+     "passing": "3-3",
+     "last3f": "37.0",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 1,
+     "name": "ジーティートゥルー",
+     "popularity": 12,
+     "jockey": "河原田菜々",
+     "passing": "8-7",
+     "last3f": "37.0",
+     "comment": "中団から伸びて6着"
+    },
+    {
+     "finish": "7",
+     "number": 4,
+     "name": "ラッキーバック",
+     "popularity": 3,
+     "jockey": "原優介",
+     "passing": "13-13",
+     "last3f": "36.7",
+     "comment": "後方から追い上げ7着"
+    },
+    {
+     "finish": "8",
+     "number": 8,
+     "name": "タマモヒロイン",
+     "popularity": 13,
+     "jockey": "森田誠也",
+     "passing": "6-8",
+     "last3f": "37.5",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "9",
+     "number": 3,
+     "name": "メイショウテリオス",
+     "popularity": 8,
+     "jockey": "石田拓郎",
+     "passing": "5-5",
+     "last3f": "37.6",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "10",
+     "number": 12,
+     "name": "ディーエストッキー",
+     "popularity": 5,
+     "jockey": "小沢大仁",
+     "passing": "14-14",
+     "last3f": "37.0",
+     "comment": "後方から追い上げ10着（同着）"
+    },
+    {
+     "finish": "10",
+     "number": 13,
+     "name": "ペイシャクロス",
+     "popularity": 9,
+     "jockey": "永島まなみ",
+     "passing": "4-4",
+     "last3f": "37.9",
+     "comment": "先行したが直線で伸び欠く（同着）"
+    },
+    {
+     "finish": "12",
+     "number": 14,
+     "name": "ゼンノフォトン",
+     "popularity": 1,
+     "jockey": "小林美駒",
+     "passing": "7-6",
+     "last3f": "37.9",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "13",
+     "number": 10,
+     "name": "シャインミラカナ",
+     "popularity": 14,
+     "jockey": "秋山稔樹",
+     "passing": "12-12",
+     "last3f": "37.6",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "14",
+     "number": 7,
+     "name": "ディヴァインスカイ",
+     "popularity": 7,
+     "jockey": "松本大輝",
+     "passing": "11-11",
+     "last3f": "37.6",
+     "comment": "後方から伸びず最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 8,
+   "raceName": "サラ系3歳以上",
+   "surface": "芝",
+   "distance": 2000,
+   "courseTrait": "中京芝2000は直線が長く、末脚勝負になりやすい。スローなら前の組も残る",
+   "raceFlow": "ペースはスロー（テン3F 37.1／上がり3F 34.4）。逃げた13番は3着に粘り、好位の1番人気アメテュストスがクビ差で抜け出す先行決着",
+   "winnerStyle": "先行型（通過5-6-6-6番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 15,
+     "name": "アメテュストス",
+     "popularity": 1,
+     "jockey": "佐々木大輔",
+     "passing": "5-6-6-6",
+     "last3f": "34.0",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 2,
+     "name": "ウインポセイドン",
+     "popularity": 5,
+     "jockey": "斎藤新",
+     "passing": "8-5-7-7",
+     "last3f": "33.9",
+     "comment": "中団から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 13,
+     "name": "ディアボリカドンナ",
+     "popularity": 4,
+     "jockey": "今村聖奈",
+     "passing": "1-1-1-1",
+     "last3f": "34.7",
+     "comment": "逃げて粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 17,
+     "name": "フィンガーレイクス",
+     "popularity": 2,
+     "jockey": "富田暁",
+     "passing": "9-9-9-9",
+     "last3f": "34.0",
+     "comment": "後方から追い上げ4着"
+    },
+    {
+     "finish": "5",
+     "number": 4,
+     "name": "ジャグアール",
+     "popularity": 16,
+     "jockey": "原優介",
+     "passing": "15-15-16-17",
+     "last3f": "33.4",
+     "comment": "後方から最速の上がりで追い上げ5着"
+    },
+    {
+     "finish": "6",
+     "number": 7,
+     "name": "ユメシルベ",
+     "popularity": 12,
+     "jockey": "国分恭介",
+     "passing": "12-12-13-13",
+     "last3f": "33.8",
+     "comment": "後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 18,
+     "name": "タイセイアビオン",
+     "popularity": 6,
+     "jockey": "小林美駒",
+     "passing": "7-7-4-4",
+     "last3f": "34.9",
+     "comment": "好位から伸びて7着"
+    },
+    {
+     "finish": "8",
+     "number": 9,
+     "name": "トリニタリオ",
+     "popularity": 3,
+     "jockey": "丸山元気",
+     "passing": "3-3-3-3",
+     "last3f": "34.8",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "9",
+     "number": 12,
+     "name": "ヤマニンリンキング",
+     "popularity": 17,
+     "jockey": "石川裕紀人",
+     "passing": "10-11-11-11",
+     "last3f": "34.3",
+     "comment": "後方から追い上げ9着"
+    },
+    {
+     "finish": "10",
+     "number": 6,
+     "name": "ウインマニフィーク",
+     "popularity": 7,
+     "jockey": "石神深道",
+     "passing": "4-4-5-5",
+     "last3f": "34.7",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "11",
+     "number": 11,
+     "name": "ウインファヴォリ",
+     "popularity": 10,
+     "jockey": "原田和真",
+     "passing": "16-16-15-15",
+     "last3f": "34.2",
+     "comment": "後方から追い上げ11着"
+    },
+    {
+     "finish": "12",
+     "number": 8,
+     "name": "アドミラルシップ",
+     "popularity": 9,
+     "jockey": "小沢大仁",
+     "passing": "18-18-18-18",
+     "last3f": "33.8",
+     "comment": "終始最後方から追い上げ12着"
+    },
+    {
+     "finish": "13",
+     "number": 3,
+     "name": "リアルセンター",
+     "popularity": 11,
+     "jockey": "西塚洸二",
+     "passing": "11-10-10-10",
+     "last3f": "34.8",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "14",
+     "number": 10,
+     "name": "ワールドブレイヴ",
+     "popularity": 14,
+     "jockey": "高杉吏麒",
+     "passing": "17-17-17-16",
+     "last3f": "34.3",
+     "comment": "後方から追い上げ14着"
+    },
+    {
+     "finish": "15",
+     "number": 14,
+     "name": "ワンダースアン",
+     "popularity": 15,
+     "jockey": "森田誠也",
+     "passing": "2-2-2-2",
+     "last3f": "35.6",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "16",
+     "number": 1,
+     "name": "グランツローゼ",
+     "popularity": 18,
+     "jockey": "河原田菜々",
+     "passing": "14-14-14-14",
+     "last3f": "34.7",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "17",
+     "number": 5,
+     "name": "ハーディジェナー",
+     "popularity": 13,
+     "jockey": "吉田隼人",
+     "passing": "6-8-8-8",
+     "last3f": "35.4",
+     "comment": "好位も直線で失速"
+    },
+    {
+     "finish": "18",
+     "number": 16,
+     "name": "マイネルグレート",
+     "popularity": 8,
+     "jockey": "Ｍデムーロ",
+     "passing": "13-13-12-12",
+     "last3f": "35.3",
+     "comment": "後方から伸びず最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 9,
+   "raceName": "こうやまき賞（サラ系2歳1勝クラス）",
+   "surface": "芝",
+   "distance": 1600,
+   "courseTrait": "中京芝1600は直線が長く末脚勝負になりやすい。スローなら前の組も残る",
+   "raceFlow": "ペースはスロー（テン3F 35.8／上がり3F 34.5）。逃げた1番は7着に沈み、後方から進出した1番人気インテルラゴスがクビ差で差し切る追い込み決着。3連単2,180円の堅い決着",
+   "winnerStyle": "追い込み型（通過8-7-7番手、後方から直線で差し切った）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 4,
+     "name": "インテルラゴス",
+     "popularity": 1,
+     "jockey": "石川裕紀人",
+     "passing": "8-7-7",
+     "last3f": "33.7",
+     "comment": "後方から差し切って勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 8,
+     "name": "トップレイアー",
+     "popularity": 2,
+     "jockey": "今村聖奈",
+     "passing": "6-6-6",
+     "last3f": "34.1",
+     "comment": "中団から伸びて2着"
+    },
+    {
+     "finish": "3",
+     "number": 3,
+     "name": "メイショウセイクウ",
+     "popularity": 4,
+     "jockey": "吉田隼人",
+     "passing": "4-4-4",
+     "last3f": "34.5",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 5,
+     "name": "サウンズオーサム",
+     "popularity": 5,
+     "jockey": "丸山元気",
+     "passing": "2-2-2",
+     "last3f": "35.2",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "5",
+     "number": 7,
+     "name": "スーサンコルティナ",
+     "popularity": 3,
+     "jockey": "田口貫太",
+     "passing": "3-3-3",
+     "last3f": "35.3",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "6",
+     "number": 6,
+     "name": "ベルヴェール",
+     "popularity": 7,
+     "jockey": "亀田温心",
+     "passing": "5-5-5",
+     "last3f": "35.4",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "7",
+     "number": 1,
+     "name": "キムケンシーサー",
+     "popularity": 6,
+     "jockey": "富田暁",
+     "passing": "1-1-1",
+     "last3f": "36.3",
+     "comment": "逃げたが直線で大失速"
+    },
+    {
+     "finish": "8",
+     "number": 2,
+     "name": "ロックオンドーロ",
+     "popularity": 8,
+     "jockey": "斎藤新",
+     "passing": "7-8-8",
+     "last3f": "35.8",
+     "comment": "後方から伸びず最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 10,
+   "raceName": "中京日経賞（サラ系3歳以上2勝クラス）",
+   "surface": "ダート",
+   "distance": 1800,
+   "courseTrait": "ダート中距離は先行有利が基本。中京ダ1800はコーナーがきつく、ペースが落ち着けば好位組が残りやすい",
+   "raceFlow": "ペースはミドル（テン3F 38.0／上がり3F 37.6）。逃げた4番は4着に粘り、2番手追走の7番人気ラヴアンドライクが1.3/4馬身差で抜け出す先行決着。3連単190,810円の大波乱。6番ヴァンアグレアブルは競走中止",
+   "winnerStyle": "先行型（通過2-2-2-2番手、2番手追走から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 1,
+     "name": "ラヴアンドライク",
+     "popularity": 7,
+     "jockey": "佐々木大輔",
+     "passing": "2-2-2-2",
+     "last3f": "37.5",
+     "comment": "2番手追走から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 8,
+     "name": "アンティスマ",
+     "popularity": 1,
+     "jockey": "太宰啓介",
+     "passing": "9-9-8-7",
+     "last3f": "37.3",
+     "comment": "後方から追い込んで2着"
+    },
+    {
+     "finish": "3",
+     "number": 5,
+     "name": "カルミアクラウン",
+     "popularity": 11,
+     "jockey": "北村友一",
+     "passing": "3-3-4-4",
+     "last3f": "37.9",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 4,
+     "name": "セレーノ",
+     "popularity": 12,
+     "jockey": "鮫島克駿",
+     "passing": "1-1-1-1",
+     "last3f": "38.1",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "5",
+     "number": 11,
+     "name": "ベルイストワール",
+     "popularity": 9,
+     "jockey": "石川裕紀人",
+     "passing": "14-15-15-14",
+     "last3f": "36.9",
+     "comment": "後方から最速の上がりで追い上げ5着"
+    },
+    {
+     "finish": "6",
+     "number": 3,
+     "name": "ヴァズレーヌ",
+     "popularity": 8,
+     "jockey": "小崎綾也",
+     "passing": "7-6-6-8",
+     "last3f": "37.7",
+     "comment": "中団から伸びて6着"
+    },
+    {
+     "finish": "7",
+     "number": 10,
+     "name": "コンアフェット",
+     "popularity": 13,
+     "jockey": "丸山元気",
+     "passing": "15-14-13-13",
+     "last3f": "37.5",
+     "comment": "後方から追い上げ7着"
+    },
+    {
+     "finish": "8",
+     "number": 16,
+     "name": "カロローザ",
+     "popularity": 10,
+     "jockey": "酒井学",
+     "passing": "5-5-5-6",
+     "last3f": "38.3",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "9",
+     "number": 15,
+     "name": "ハヤブサオヒメサマ",
+     "popularity": 15,
+     "jockey": "吉田隼人",
+     "passing": "8-8-9-9",
+     "last3f": "37.9",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "10",
+     "number": 2,
+     "name": "プウスカンドゥール",
+     "popularity": 16,
+     "jockey": "中井裕二",
+     "passing": "13-12-10-10",
+     "last3f": "37.9",
+     "comment": "後方から追い上げ10着"
+    },
+    {
+     "finish": "11",
+     "number": 12,
+     "name": "エリーニック",
+     "popularity": 2,
+     "jockey": "小林美駒",
+     "passing": "12-13-14-15",
+     "last3f": "37.8",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "12",
+     "number": 14,
+     "name": "エイコーンドリーム",
+     "popularity": 3,
+     "jockey": "鮫島良太",
+     "passing": "6-7-7-5",
+     "last3f": "38.4",
+     "comment": "好位から伸びて12着"
+    },
+    {
+     "finish": "13",
+     "number": 13,
+     "name": "マタミカンサン",
+     "popularity": 5,
+     "jockey": "小沢大仁",
+     "passing": "4-4-3-3",
+     "last3f": "38.8",
+     "comment": "先行したが直線で大失速"
+    },
+    {
+     "finish": "14",
+     "number": 9,
+     "name": "シェーラ",
+     "popularity": 14,
+     "jockey": "森田誠也",
+     "passing": "11-11-12-12",
+     "last3f": "38.2",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "15",
+     "number": 7,
+     "name": "タマモチョコチップ",
+     "popularity": 6,
+     "jockey": "石田拓郎",
+     "passing": "10-10-11-11",
+     "last3f": "38.2",
+     "comment": "中団から伸びず最下位"
+    },
+    {
+     "finish": "中止",
+     "number": 6,
+     "name": "ヴァンアグレアブル",
+     "popularity": 4,
+     "jockey": "斎藤新",
+     "passing": "16-16-16-16",
+     "last3f": "計測なし",
+     "comment": "競走中止"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 11,
+   "raceName": "飛騨ステークス（サラ系3歳以上3勝クラス）",
+   "surface": "芝",
+   "distance": 1600,
+   "courseTrait": "中京芝1600は直線が長く末脚勝負になりやすい。スローなら前の組も残る",
+   "raceFlow": "ペースはスロー（テン3F 36.3／上がり3F 33.6）。逃げた10番は7着に沈み、好位の1番人気グローリーリンクが1.1/4馬身差で抜け出す先行決着",
+   "winnerStyle": "先行型（通過3-3-3番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 8,
+     "name": "グローリーリンク",
+     "popularity": 1,
+     "jockey": "高杉吏麒",
+     "passing": "3-3-3",
+     "last3f": "33.3",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 3,
+     "name": "キングメーカー",
+     "popularity": 9,
+     "jockey": "吉田隼人",
+     "passing": "7-6-6",
+     "last3f": "33.1",
+     "comment": "中団から最速の上がりで追い込んで2着"
+    },
+    {
+     "finish": "3",
+     "number": 5,
+     "name": "ヴォーカライズ",
+     "popularity": 2,
+     "jockey": "斎藤新",
+     "passing": "2-2-2",
+     "last3f": "33.7",
+     "comment": "先行して粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 1,
+     "name": "アウフヘーベン",
+     "popularity": 4,
+     "jockey": "鮫島克駿",
+     "passing": "4-4-4",
+     "last3f": "33.5",
+     "comment": "先行して粘り4着"
+    },
+    {
+     "finish": "5",
+     "number": 2,
+     "name": "テラメリタ",
+     "popularity": 6,
+     "jockey": "酒井学",
+     "passing": "5-5-5",
+     "last3f": "33.5",
+     "comment": "好位から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 11,
+     "name": "リゾートアイランド",
+     "popularity": 11,
+     "jockey": "北村友一",
+     "passing": "12-12-12",
+     "last3f": "33.0",
+     "comment": "終始最後方から最速の上がりで追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 10,
+     "name": "コムユンプリュム",
+     "popularity": 7,
+     "jockey": "佐々木大輔",
+     "passing": "1-1-1",
+     "last3f": "34.1",
+     "comment": "逃げたが直線で失速"
+    },
+    {
+     "finish": "8",
+     "number": 6,
+     "name": "ネーヴェフレスカ",
+     "popularity": 10,
+     "jockey": "田口貫太",
+     "passing": "6-7-7",
+     "last3f": "33.5",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "9",
+     "number": 7,
+     "name": "ウィルオレオール",
+     "popularity": 12,
+     "jockey": "原優介",
+     "passing": "8-9-9",
+     "last3f": "33.4",
+     "comment": "後方から追い上げ9着"
+    },
+    {
+     "finish": "10",
+     "number": 4,
+     "name": "アンドゥーリル",
+     "popularity": 5,
+     "jockey": "中井裕二",
+     "passing": "9-11-10",
+     "last3f": "33.4",
+     "comment": "後方から追い上げ10着"
+    },
+    {
+     "finish": "11",
+     "number": 12,
+     "name": "ウォーターガーベラ",
+     "popularity": 8,
+     "jockey": "富田暁",
+     "passing": "11-10-11",
+     "last3f": "33.5",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "12",
+     "number": 9,
+     "name": "ビップディラン",
+     "popularity": 3,
+     "jockey": "Ｍデムーロ",
+     "passing": "10-8-8",
+     "last3f": "33.7",
+     "comment": "中団から伸びず最下位"
+    }
+   ]
+  },
+  {
+   "venue": "中京競馬場",
+   "raceNumber": 12,
+   "raceName": "サラ系3歳以上",
+   "surface": "芝",
+   "distance": 1400,
+   "courseTrait": "中京芝1400は直線が長く、差し・追い込みも届く。ただしペースが落ち着けば前の組も残る",
+   "raceFlow": "ペースはミドル（テン3F 33.8／上がり3F 34.8）。逃げた14番は3着に粘り、好位の4番人気チュウワメロディーがアタマ差で抜け出す先行決着。3連単94,810円",
+   "winnerStyle": "先行型（通過5-6番手、好位から直線で抜け出した）",
+   "horses": [
+    {
+     "finish": "1",
+     "number": 11,
+     "name": "チュウワメロディー",
+     "popularity": 4,
+     "jockey": "小崎綾也",
+     "passing": "5-6",
+     "last3f": "34.3",
+     "comment": "好位から抜け出して勝ち"
+    },
+    {
+     "finish": "2",
+     "number": 1,
+     "name": "フロンティエール",
+     "popularity": 2,
+     "jockey": "古川吉洋",
+     "passing": "10-10",
+     "last3f": "34.0",
+     "comment": "後方から追い込んで2着"
+    },
+    {
+     "finish": "3",
+     "number": 14,
+     "name": "ホーリーステップ",
+     "popularity": 8,
+     "jockey": "藤懸貴志",
+     "passing": "1-1",
+     "last3f": "34.8",
+     "comment": "逃げて粘り3着"
+    },
+    {
+     "finish": "4",
+     "number": 4,
+     "name": "ゴッドアイ",
+     "popularity": 1,
+     "jockey": "斎藤新",
+     "passing": "4-3",
+     "last3f": "34.8",
+     "comment": "先行したが直線で伸び欠く"
+    },
+    {
+     "finish": "5",
+     "number": 10,
+     "name": "エグジスタンス",
+     "popularity": 5,
+     "jockey": "田口貫太",
+     "passing": "8-8",
+     "last3f": "34.4",
+     "comment": "中団から伸びて5着"
+    },
+    {
+     "finish": "6",
+     "number": 17,
+     "name": "ザカリナン",
+     "popularity": 12,
+     "jockey": "松本大輝",
+     "passing": "12-11",
+     "last3f": "34.1",
+     "comment": "後方から追い上げ6着"
+    },
+    {
+     "finish": "7",
+     "number": 16,
+     "name": "ミスターマーボー",
+     "popularity": 6,
+     "jockey": "原優介",
+     "passing": "9-9",
+     "last3f": "34.5",
+     "comment": "中団から伸びて7着"
+    },
+    {
+     "finish": "8",
+     "number": 13,
+     "name": "ビーチェマーレ",
+     "popularity": 10,
+     "jockey": "西塚洸二",
+     "passing": "6-7",
+     "last3f": "34.7",
+     "comment": "好位から伸びて8着"
+    },
+    {
+     "finish": "9",
+     "number": 6,
+     "name": "ドーギッド",
+     "popularity": 9,
+     "jockey": "丸山元気",
+     "passing": "13-14",
+     "last3f": "34.2",
+     "comment": "後方から追い上げ9着"
+    },
+    {
+     "finish": "10",
+     "number": 15,
+     "name": "エナジーショット",
+     "popularity": 17,
+     "jockey": "小沢大仁",
+     "passing": "11-12",
+     "last3f": "34.4",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "11",
+     "number": 18,
+     "name": "サリュエ",
+     "popularity": 7,
+     "jockey": "高杉吏麒",
+     "passing": "14-13",
+     "last3f": "34.3",
+     "comment": "後方から追い上げ11着"
+    },
+    {
+     "finish": "12",
+     "number": 8,
+     "name": "ルクスノア",
+     "popularity": 11,
+     "jockey": "荻野琢真",
+     "passing": "16-16",
+     "last3f": "34.0",
+     "comment": "後方から最速の上がりで追い上げ12着"
+    },
+    {
+     "finish": "13",
+     "number": 3,
+     "name": "フルールジェンヌ",
+     "popularity": 3,
+     "jockey": "今村聖奈",
+     "passing": "2-2",
+     "last3f": "35.4",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "14",
+     "number": 9,
+     "name": "フクノフィアーノン",
+     "popularity": 13,
+     "jockey": "富田暁",
+     "passing": "3-4",
+     "last3f": "35.3",
+     "comment": "先行したが直線で失速"
+    },
+    {
+     "finish": "15",
+     "number": 2,
+     "name": "テルケンレンスキー",
+     "popularity": 16,
+     "jockey": "野中悠太郎",
+     "passing": "7-5",
+     "last3f": "35.0",
+     "comment": "中団から伸びず"
+    },
+    {
+     "finish": "16",
+     "number": 12,
+     "name": "ルージュミレネール",
+     "popularity": 15,
+     "jockey": "永島まなみ",
+     "passing": "18-18",
+     "last3f": "34.0",
+     "comment": "終始最後方から最速の上がりで追い上げ16着"
+    },
+    {
+     "finish": "17",
+     "number": 7,
+     "name": "スペードギニー",
+     "popularity": 14,
+     "jockey": "河原田菜々",
+     "passing": "15-15",
+     "last3f": "34.4",
+     "comment": "後方から伸びず"
+    },
+    {
+     "finish": "18",
+     "number": 5,
+     "name": "ダングラール",
+     "popularity": 18,
+     "jockey": "森田誠也",
+     "passing": "17-17",
+     "last3f": "34.2",
+     "comment": "後方から伸びず最下位"
+    }
+   ]
+  }
+ ]
+}
